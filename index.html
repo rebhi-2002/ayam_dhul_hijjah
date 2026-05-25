@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل أيام النجاة — عشر ذي الحجة ١٤٤٧هـ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;600;700&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#C9A84C;--gold-light:#E8C97A;--gold-dark:#8B6914;
+  --em:#1A4A3A;--em-mid:#2D6B52;--em-pale:#4FAE8A;
+  --bg:#0A0F0D;--card:#15221C;--card2:#1C2E23;
+  --cream:#F5EDD8;--cream-dk:#DDD0B0;
+  --txt:#EDE4CC;--txt-dim:#A89970;
+  --border:rgba(201,168,76,0.15);
+}
+body.ruhani{
+  --gold:#C9A0FF;--gold-light:#E0CAFF;--gold-dark:#7B50BF;
+  --em:#1A1A40;--em-mid:#2D2D70;--em-pale:#9A8FDF;
+  --bg:#08080F;--card:#12121E;--card2:#18182C;
+  --cream:#E8E0FF;--cream-dk:#C0B0EE;
+  --txt:#DDD5F5;--txt-dim:#8878AA;
+  --border:rgba(200,160,255,0.15);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Cairo',sans-serif;line-height:1.8;overflow-x:hidden;transition:background .4s,color .4s}
+#stars{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+
+.ctrl-theme{position:fixed;top:64px;left:14px;z-index:300;background:rgba(0,0,0,.8);border:1px solid var(--border);color:var(--gold);font-family:'Cairo',sans-serif;font-size:.75rem;font-weight:700;padding:8px 14px;border-radius:20px;cursor:pointer;backdrop-filter:blur(8px);transition:all .3s}
+.ctrl-ver{position:fixed;bottom:14px;left:14px;z-index:300;background:rgba(0,0,0,.8);border:1px solid var(--border);color:var(--txt-dim);font-size:.65rem;padding:5px 10px;border-radius:20px;cursor:pointer;backdrop-filter:blur(8px)}
+.ctrl-ver:hover{color:var(--gold)}
+
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:500;align-items:center;justify-content:center;padding:20px}
+.overlay.open{display:flex}
+.modal{background:var(--card);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:28px;max-width:460px;width:100%;max-height:80vh;overflow-y:auto;position:relative}
+.modal-x{position:absolute;top:12px;left:16px;background:none;border:none;color:var(--txt-dim);font-size:1.2rem;cursor:pointer}
+.modal-x:hover{color:var(--gold)}
+.modal h3{font-family:'Scheherazade New',serif;font-size:1.4rem;color:var(--gold-light);margin-bottom:20px;text-align:center}
+.cl-item{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.cl-item:last-child{border-bottom:none}
+.cl-v{display:inline-block;background:rgba(201,168,76,.1);border:1px solid var(--gold);color:var(--gold);font-size:.7rem;font-weight:700;padding:2px 10px;border-radius:20px;margin-bottom:6px}
+.cl-list{list-style:none}
+.cl-list li{font-size:.82rem;color:var(--txt);padding:3px 0;position:relative;padding-right:14px}
+.cl-list li::before{content:'❖';position:absolute;right:0;color:var(--gold);font-size:.6rem;top:6px}
+
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;z-index:1}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(30,80,55,.5) 0%,transparent 70%),radial-gradient(ellipse 50% 40% at 20% 80%,rgba(201,168,76,.08) 0%,transparent 60%)}
+.moon{width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F5EDD8,#C9A84C 50%,#8B6914);box-shadow:0 0 60px rgba(201,168,76,.5),0 0 120px rgba(201,168,76,.2);margin-bottom:28px;position:relative;animation:glow 4s ease-in-out infinite}
+.moon::before{content:'';position:absolute;top:15%;left:20%;width:30%;height:30%;border-radius:50%;background:rgba(255,255,255,.15)}
+@keyframes glow{0%,100%{box-shadow:0 0 60px rgba(201,168,76,.5)}50%{box-shadow:0 0 90px rgba(201,168,76,.7)}}
+.badge-sm{display:inline-block;background:linear-gradient(135deg,var(--gold-dark),var(--gold));color:var(--bg);font-size:.72rem;font-weight:700;letter-spacing:3px;padding:5px 18px;border-radius:2px;margin-bottom:18px}
+.hero h1{font-family:'Scheherazade New',serif;font-size:clamp(2rem,6vw,4.2rem);font-weight:700;color:var(--gold-light);text-shadow:0 0 40px rgba(201,168,76,.4);margin-bottom:14px;line-height:1.3}
+.hero-sub{font-family:'Amiri',serif;font-size:clamp(.9rem,2.5vw,1.3rem);color:var(--txt-dim);max-width:600px;margin-bottom:28px}
+.ayah-box{font-family:'Scheherazade New',serif;font-size:clamp(1rem,2.5vw,1.5rem);color:var(--cream-dk);background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-right:4px solid var(--gold);padding:18px 24px;border-radius:4px;max-width:680px;line-height:2.2}
+.ayah-ref{font-family:'Cairo',sans-serif;font-size:.78rem;color:var(--gold);margin-top:6px;display:block}
+
+.nav{position:sticky;top:0;z-index:200;background:rgba(0,0,0,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:9px 16px}
+.nb{background:transparent;border:1px solid rgba(201,168,76,.2);color:var(--txt-dim);font-family:'Cairo',sans-serif;font-size:.76rem;font-weight:600;padding:5px 12px;border-radius:3px;cursor:pointer;transition:all .25s;white-space:nowrap}
+.nb:hover,.nb.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+
+.sec{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:56px 20px}
+.sec-title{font-family:'Scheherazade New',serif;font-size:clamp(1.6rem,4vw,2.6rem);color:var(--gold-light);margin-bottom:8px;text-align:center}
+.sec-sub{text-align:center;color:var(--txt-dim);font-size:.88rem;margin-bottom:36px;font-family:'Amiri',serif}
+.divider{text-align:center;color:var(--gold);font-size:1.3rem;margin-bottom:36px;opacity:.6}
+
+.days-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:40px}
+.day-card{background:var(--card);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:8px;padding:24px;transition:transform .3s,box-shadow .3s}
+.day-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.day-card.eid{border-top-color:var(--em-pale);background:linear-gradient(135deg,var(--card),rgba(26,74,58,.25))}
+.day-num{font-size:2.8rem;font-weight:900;color:rgba(201,168,76,.15);line-height:1;margin-bottom:6px}
+.day-name{font-family:'Scheherazade New',serif;font-size:1.3rem;color:var(--gold-light);margin-bottom:4px}
+.day-date{font-size:.78rem;color:var(--txt-dim);margin-bottom:12px}
+.day-desc{font-size:.85rem;color:var(--txt);line-height:1.85}
+
+.tbl-wrap{overflow-x:auto;border-radius:10px;border:1px solid var(--border)}
+.ptbl{width:100%;border-collapse:collapse;font-family:'Cairo',sans-serif;font-size:.8rem}
+.ptbl th{background:linear-gradient(135deg,var(--em),var(--em-mid));color:var(--gold-light);padding:10px;text-align:center;font-weight:700;white-space:nowrap}
+.ptbl td{padding:9px 10px;text-align:center;border-bottom:1px solid rgba(201,168,76,.06);color:var(--txt);white-space:nowrap}
+.ptbl tr:last-child td{border-bottom:none}
+.ptbl tr:hover td{background:rgba(201,168,76,.04)}
+.ptbl tr.arafa td{background:rgba(201,168,76,.07);font-weight:700}
+.ptbl tr.eid td{background:rgba(79,174,138,.1);color:var(--em-pale);font-weight:700}
+.ptbl .dlbl{font-weight:700;color:var(--gold-light);text-align:right!important;padding-right:14px!important}
+.c-fajr{color:#7EC8E3}.c-dhr{color:#FFD700}.c-asr{color:#FFA07A}.c-mgr{color:#FF8C69}.c-isha{color:#DDA0DD}
+.eid-badge{display:inline-block;background:rgba(79,174,138,.15);border:1px solid var(--em-pale);color:var(--em-pale);font-size:.75rem;padding:4px 14px;border-radius:20px;font-weight:700;margin-top:12px}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:22px;transition:all .3s;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:0;right:0;width:70px;height:70px;border-radius:0 8px 0 70px;background:rgba(201,168,76,.12);pointer-events:none}
+.card:hover{border-color:rgba(201,168,76,.3)}
+.card-icon{font-size:1.8rem;margin-bottom:10px;display:block}
+.card-title{font-family:'Scheherazade New',serif;font-size:1.2rem;color:var(--gold-light);margin-bottom:8px}
+.card-body{font-size:.84rem;color:var(--txt);line-height:1.95}
+.card-body strong{color:var(--gold)}
+
+.sch-day{margin-bottom:36px}
+.sch-hdr{background:linear-gradient(135deg,var(--em),var(--em-mid));border-radius:8px 8px 0 0;padding:14px 20px}
+.sch-hdr.arafa{background:linear-gradient(135deg,#1a5240,#2d8b6a)}
+.sch-title{font-family:'Scheherazade New',serif;font-size:1.2rem;color:var(--gold-light);line-height:1.4}
+.sch-sub{font-size:.76rem;color:rgba(245,237,216,.7);margin-top:3px}
+.sch-tbl{background:var(--card);border:1px solid var(--border);border-top:none;border-radius:0 0 8px 8px}
+.slot{display:flex;border-bottom:1px solid rgba(201,168,76,.06)}
+.slot:last-child{border-bottom:none}
+.slot:hover{background:rgba(201,168,76,.04)}
+.slot-time{flex-shrink:0;width:76px;padding:12px 8px;font-size:.68rem;color:var(--gold);font-weight:700;border-left:1px solid rgba(201,168,76,.1);display:flex;align-items:flex-start;justify-content:flex-end;text-align:left;line-height:1.4}
+.slot-body{flex:1;padding:12px 14px;min-width:0}
+.slot-body strong{display:block;font-family:'Scheherazade New',serif;font-size:.98rem;color:var(--gold-light);margin-bottom:3px}
+.slot-body span{font-size:.79rem;color:var(--txt-dim);line-height:1.65;display:block}
+.slot-pri{flex-shrink:0;width:60px;padding:12px 6px;display:flex;align-items:flex-start;justify-content:center}
+.pri{font-size:.6rem;padding:3px 5px;border-radius:12px;font-weight:700;text-align:center;line-height:1.3}
+.pri.h{background:rgba(201,168,76,.15);color:var(--gold);border:1px solid rgba(201,168,76,.3)}
+.pri.m{background:rgba(79,174,138,.1);color:var(--em-pale);border:1px solid rgba(79,174,138,.2)}
+.pri.f{background:rgba(181,101,29,.15);color:#D4884A;border:1px solid rgba(181,101,29,.3)}
+
+/* DHIKR GRID */
+.dhkr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.dhkr-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:22px;text-align:center;cursor:pointer;transition:all .3s;position:relative}
+.dhkr-card::after{content:'اضغط للتفاصيل ↓';position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(201,168,76,.12),transparent);color:var(--gold);font-size:.62rem;font-family:'Cairo',sans-serif;padding:8px 4px 6px;opacity:0;transition:opacity .3s;border-radius:0 0 8px 8px}
+.dhkr-card:hover::after{opacity:1}
+.dhkr-card:hover,.dhkr-card.selected{border-color:var(--gold)}
+.dhkr-card.selected{background:rgba(201,168,76,.05)}
+.dhkr-ar{font-family:'Scheherazade New',serif;font-size:clamp(1.05rem,2.5vw,1.55rem);color:var(--gold-light);line-height:2;margin-bottom:10px}
+.dhkr-mn{font-size:.8rem;color:var(--txt-dim);margin-bottom:8px}
+.dhkr-cnt{display:inline-block;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);color:var(--gold);font-size:.72rem;font-weight:700;padding:3px 12px;border-radius:20px}
+.dhkr-rwd{font-size:.7rem;color:var(--em-pale);margin-top:6px;display:block}
+
+/* DHIKR DETAIL BOX */
+.dhkr-detail{background:linear-gradient(135deg,rgba(26,74,58,.5),rgba(21,34,28,.9));border:1px solid var(--em-pale);border-right:4px solid var(--gold);border-radius:10px;padding:28px;margin-top:20px;display:none}
+.dhkr-detail.show{display:block}
+.dhkr-detail-title{font-family:'Scheherazade New',serif;font-size:1.5rem;color:var(--gold-light);margin-bottom:16px;text-align:center}
+.dhkr-detail-text{font-family:'Scheherazade New',serif;font-size:clamp(1.2rem,3vw,1.8rem);color:var(--cream);line-height:2.4;margin-bottom:16px;text-align:center}
+.dhkr-detail-info{font-size:.85rem;color:var(--txt-dim);line-height:1.8;border-top:1px solid rgba(201,168,76,.15);padding-top:14px;margin-top:4px;font-family:'Amiri',serif}
+.dhkr-detail-close{display:block;margin:16px auto 0;background:transparent;border:1px solid var(--border);color:var(--txt-dim);font-family:'Cairo',sans-serif;font-size:.78rem;padding:6px 18px;border-radius:4px;cursor:pointer}
+.dhkr-detail-close:hover{border-color:var(--gold);color:var(--gold)}
+
+.hadith-list{display:flex;flex-direction:column;gap:20px}
+.hadith{background:var(--card);border-radius:8px;padding:26px 28px;border-right:4px solid var(--gold);position:relative}
+.hadith.sahabi{border-right-color:var(--em-pale)}
+.hadith-q{font-family:'Scheherazade New',serif;font-size:3.5rem;color:rgba(201,168,76,.07);position:absolute;top:8px;left:16px;line-height:1}
+.hadith-txt{font-family:'Scheherazade New',serif;font-size:clamp(.95rem,2vw,1.18rem);color:var(--cream);line-height:2.2;margin-bottom:12px;position:relative;z-index:1}
+.hadith-src{font-size:.78rem;color:var(--gold);font-weight:600}
+.hadith-src::before{content:'— ';color:var(--txt-dim)}
+
+.dua{background:linear-gradient(135deg,rgba(26,74,58,.4),rgba(21,34,28,.8));border:1px solid rgba(79,174,138,.2);border-radius:10px;padding:30px;margin-bottom:18px;position:relative;overflow:hidden}.dua::before{content:'';position:absolute;top:-30px;right:-30px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(79,174,138,.08),transparent);pointer-events:none}
+.dua-lbl{font-size:.72rem;color:var(--em-pale);font-weight:700;letter-spacing:2px;margin-bottom:14px;display:block}
+.dua-ar{font-family:'Scheherazade New',serif;font-size:clamp(1rem,2.5vw,1.5rem);color:var(--cream);line-height:2.4;margin-bottom:14px}
+.dua-mn{font-size:.85rem;color:var(--txt-dim);font-family:'Amiri',serif;border-top:1px solid rgba(201,168,76,.1);padding-top:12px;line-height:1.85}
+
+.arafa-banner{background:linear-gradient(135deg,var(--em),#0f3325);border:2px solid var(--em-pale);border-radius:12px;padding:32px;text-align:center;margin:28px 0}
+.arafa-banner h2{font-family:'Scheherazade New',serif;font-size:clamp(1.4rem,4vw,2.3rem);color:var(--gold-light);margin-bottom:14px}
+.arafa-banner p{font-family:'Amiri',serif;font-size:clamp(.88rem,2vw,1.1rem);color:var(--txt);max-width:580px;margin:0 auto}
+
+.steps{counter-reset:steps;display:flex;flex-direction:column;gap:14px}
+.step{counter-increment:steps;background:var(--card);border-radius:8px;padding:20px 20px 20px 60px;position:relative;border:1px solid var(--border)}
+.step::before{content:counter(steps);position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:2.2rem;font-weight:900;color:rgba(201,168,76,.07);font-family:'Cairo',sans-serif}
+.step h4{color:var(--gold);font-family:'Scheherazade New',serif;font-size:1.05rem;margin-bottom:5px}
+.step p{font-size:.83rem;color:var(--txt-dim);line-height:1.85}
+
+/* COUNTER */
+.ctr-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px;text-align:center;margin:24px 0}
+.dhkr-sel{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+.dsel{background:var(--card2);border:1px solid var(--border);color:var(--txt-dim);font-family:'Cairo',sans-serif;font-size:.8rem;padding:6px 13px;border-radius:4px;cursor:pointer;transition:all .2s}
+.dsel.on{background:rgba(201,168,76,.1);border-color:var(--gold);color:var(--gold)}
+.ctr-lbl{font-family:'Scheherazade New',serif;font-size:1.4rem;color:var(--cream);margin-bottom:4px}
+.ctr-num{font-size:clamp(3rem,10vw,4.8rem);font-weight:900;color:var(--gold-light);line-height:1;margin:14px 0;font-family:'Cairo',sans-serif;transition:color .3s,text-shadow .3s}
+.ctr-num.ms1{color:#C0C0C0!important;text-shadow:0 0 30px rgba(192,192,192,.5)!important}
+.ctr-num.ms2{color:#FFD700!important;text-shadow:0 0 40px rgba(255,215,0,.7)!important}
+.ctr-num.ms3{color:var(--em-pale)!important;text-shadow:0 0 40px rgba(79,174,138,.7)!important}
+.hasanat{font-size:.8rem;color:var(--em-pale);margin-bottom:6px}
+.pbar-wrap{width:100%;background:rgba(201,168,76,.1);border-radius:20px;height:7px;margin:6px auto 3px;max-width:280px;overflow:hidden}
+.pbar{height:100%;border-radius:20px;background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--gold-light));transition:width .3s}
+.ctr-meta{font-size:.76rem;color:var(--txt-dim);margin-bottom:12px}
+.ctr-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.btn-main{background:var(--gold);color:var(--bg);border:none;font-family:'Cairo',sans-serif;font-size:1rem;font-weight:700;padding:11px 32px;border-radius:4px;cursor:pointer;transition:all .2s}
+.btn-main:hover{background:var(--gold-light);transform:scale(1.03)}
+.btn-main:active{transform:scale(.97)}
+.btn-sm{background:transparent;border:1px solid var(--border);color:var(--txt-dim);font-family:'Cairo',sans-serif;font-size:.8rem;padding:9px 18px;border-radius:4px;cursor:pointer;transition:all .2s}
+.btn-sm:hover{border-color:var(--gold);color:var(--gold)}
+.save-badge{font-size:.68rem;color:var(--em-pale);margin-top:10px;opacity:0;transition:opacity 1s}
+.save-badge.show{opacity:1}
+.toast{position:fixed;top:80px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--em),var(--em-mid));border:1px solid var(--gold);color:var(--gold-light);font-family:'Scheherazade New',serif;font-size:1.05rem;padding:11px 26px;border-radius:8px;z-index:400;box-shadow:0 8px 30px rgba(0,0,0,.4);text-align:center;animation:tin .4s ease;pointer-events:none}
+@keyframes tin{from{opacity:0;transform:translateX(-50%) translateY(-10px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.tip{background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:18px;display:flex;gap:12px;align-items:flex-start}
+.tip-i{font-size:1.5rem;min-width:32px}
+.tip h4{color:var(--gold);font-size:.88rem;margin-bottom:3px}
+.tip p{font-size:.8rem;color:var(--txt-dim);line-height:1.75}
+
+.hl{background:rgba(201,168,76,.07);border:1px solid rgba(201,168,76,.2);border-radius:8px;padding:18px 22px;margin:18px 0;font-family:'Scheherazade New',serif;font-size:1rem;color:var(--cream);line-height:2}
+
+.footer{position:relative;z-index:1;text-align:center;padding:40px 20px 60px;border-top:1px solid var(--border);color:var(--txt-dim);font-size:.84rem;font-family:'Amiri',serif}
+.footer-dua{font-family:'Scheherazade New',serif;font-size:1.15rem;color:var(--gold);margin-bottom:10px}
+.name-wrap{margin-top:36px;padding:28px 20px;border:1px solid rgba(201,168,76,.2);border-radius:12px;background:linear-gradient(135deg,rgba(26,74,58,.2),rgba(139,105,20,.08));display:inline-block;max-width:380px;width:100%}
+.name-orn{font-size:1rem;color:var(--gold);letter-spacing:8px;margin-bottom:8px;opacity:.7}
+.name-lbl{font-family:'Amiri',serif;font-size:.82rem;color:var(--txt-dim);margin-bottom:8px}
+.name-text{font-family:'Scheherazade New',serif;font-size:clamp(1.8rem,5vw,3rem);font-weight:700;background:linear-gradient(135deg,var(--gold-dark),var(--gold-light),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.4;margin-bottom:12px;letter-spacing:2px}
+.name-dua{font-family:'Amiri',serif;font-size:.85rem;color:var(--em-pale);line-height:1.8;max-width:340px;margin:0 auto}
+.sep{text-align:center;padding:18px 0;color:rgba(201,168,76,.3);font-size:1.4rem;letter-spacing:8px}
+
+@media(max-width:600px){
+  .slot-time{width:64px;font-size:.63rem;padding:10px 5px}
+  .slot-body{padding:10px 10px}
+  .slot-body strong{font-size:.9rem}
+  .slot-body span{font-size:.74rem}
+  .slot-pri{width:50px;padding:10px 3px}
+  .pri{font-size:.56rem;padding:2px 4px}
+  .step{padding-right:18px;padding-left:58px}
+  .step::before{right:auto;left:12px}
+}
+
+/* BROWSER HINT BANNER */
+.browser-hint{position:fixed;bottom:60px;right:14px;z-index:400;max-width:280px;background:linear-gradient(135deg,#1A3A2A,#0f2318);border:1px solid rgba(201,168,76,.35);border-right:3px solid #C9A84C;border-radius:10px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.5);animation:hintIn .5s ease}
+@keyframes hintIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.browser-hint-title{font-family:'Cairo',sans-serif;font-size:.78rem;font-weight:700;color:#E8C97A;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.browser-hint-body{font-family:'Cairo',sans-serif;font-size:.72rem;color:#A89970;line-height:1.7}
+.browser-hint-body strong{color:#EDE4CC}
+.browser-hint-close{position:absolute;top:8px;left:10px;background:none;border:none;color:#A89970;font-size:.85rem;cursor:pointer;padding:2px}
+.browser-hint-close:hover{color:#C9A84C}
+
+/* BILLION HASANAT SECTION */
+.billion-section{background:linear-gradient(135deg,rgba(26,74,58,.3),rgba(15,25,18,.9));border:1px solid rgba(201,168,76,.2);border-radius:12px;padding:32px;margin:20px 0}
+.billion-intro{font-family:'Scheherazade New',serif;font-size:clamp(1rem,2.5vw,1.25rem);color:var(--cream);line-height:2.2;text-align:center;margin-bottom:28px;padding:20px;background:rgba(201,168,76,.07);border-radius:8px;border-right:3px solid var(--gold)}
+.billion-tabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:24px}
+.btab{background:var(--card2);border:1px solid var(--border);color:var(--txt-dim);font-family:'Cairo',sans-serif;font-size:.75rem;font-weight:700;padding:6px 14px;border-radius:4px;cursor:pointer;transition:all .25s}
+.btab.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.billion-panel{display:none;animation:fadeIn .4s ease}
+.billion-panel.show{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.billion-formulas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.bformula{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:18px 20px;font-family:'Scheherazade New',serif;font-size:clamp(1rem,2.5vw,1.3rem);color:var(--cream);line-height:2;text-align:center;transition:border-color .3s}
+.bformula:hover{border-color:rgba(201,168,76,.4)}
+.bformula-note{font-family:'Cairo',sans-serif;font-size:.72rem;color:var(--gold);margin-top:6px;display:block}
+.billion-hadith{background:rgba(201,168,76,.07);border-right:3px solid var(--gold);border-radius:6px;padding:16px 20px;margin-top:20px;font-family:'Scheherazade New',serif;font-size:clamp(.95rem,2vw,1.1rem);color:var(--cream-dk);line-height:2}
+
+/* SCROLL REVEAL */
+.rev{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.rev.vis{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<!-- BROWSER HINT -->
+<div class="browser-hint" id="browserHint">
+  <button class="browser-hint-close" onclick="document.getElementById('browserHint').style.display='none'">✕</button>
+  <div class="browser-hint-title">⚠️ تنبيه مهم للعرض الصحيح</div>
+  <div class="browser-hint-body">
+    افتح هذا الملف مباشرة في<br>
+    <strong>Chrome · Firefox · Safari · Edge</strong><br>
+    <br>
+    ❌ لا يعمل في تطبيقات عرض HTML<br>
+    ❌ لا يعمل في المعاينة داخل Telegram أو WhatsApp<br>
+    <br>
+    ✅ حفظ الملف ← فتحه بالمتصفح مباشرة
+  </div>
+</div>
+
+<button class="ctrl-theme" id="themeBtn" onclick="toggleTheme()">&#127769; ثيم روحاني</button>
+<div class="ctrl-ver" onclick="document.getElementById('chModal').classList.add('open')">v2.5 — ١٤٤٧هـ</div>
+
+<div class="overlay" id="chModal">
+  <div class="modal">
+    <button class="modal-x" onclick="document.getElementById('chModal').classList.remove('open')">&#x2715;</button>
+    <h3>&#x1F4CB; سجل التحديثات</h3>
+    <div class="cl-item">
+      <span class="cl-v">v2.5</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٥ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>إضافة قسم "مليار حسنة في جلسة واحدة" كاملاً من ملف PDF بكل صيغه الـ ٨</li>
+        <li>تصحيح الظهر والعصر يوم الاثنين، والشروق والظهر يوم الثلاثاء</li>
+        <li>إنزال زر تبديل الثيم لتجنب تغطية شريط التنقل</li>
+        <li>إضافة تأثير الظهور التدريجي (Scroll Reveal) عند التمرير</li>
+        <li>إضافة بطاقتَي الدعاء والتضرع وترك الشعر والأظافر للعبادات</li>
+        <li>استعادة توهج الـ Hero وتأثير Glassmorphism لبطاقات الأدعية</li>
+        <li>إثراء وصف بانر يوم عرفة</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v2.4</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٥ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>تصحيح المغرب والعشاء من الورقة الرسمية (يوم ٧: مغرب ١٩:٤٠ عشاء ٢١:٠٩)</li>
+        <li>تصحيح تواريخ v2.0 و v2.1 في سجل التحديثات إلى ٢٤ مايو</li>
+        <li>إثراء بطاقات العبادات بنصوص الملف الأصلي ونقل الأحاديث والتفاصيل</li>
+        <li>إضافة بطاقة "الدعاء والتضرع" وبطاقة "ترك الشعر والأظافر" للعبادات</li>
+        <li>إضافة فترة الإشراق في برنامج يوم التروية</li>
+        <li>إضافة فترة "ذبح الأضحية" في برنامج يوم العيد</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v2.3</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٥ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>تصحيح أوقات الصلاة من ورقة مواقيت غزة المرفقة بدقة كاملة</li>
+        <li>إصلاح عداد الذكر: اللوحة تعرض اللفظ الكامل والزر يعرض الاسم المختصر</li>
+        <li>تغميق زخرفة زاوية بطاقات العبادات لتظهر بوضوح</li>
+        <li>مزامنة بيانات الأذكار بين الشبكة والعداد بالكامل</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v2.2</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٥ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>إصلاح أوقات الفجر: عرض الأذان الأول والثاني معاً من ورقة مواقيت غزة ١٤٤٧هـ</li>
+        <li>إعادة الحوقلة والصلاة على النبي ﷺ للأذكار وللعداد بلفظهما الكامل</li>
+        <li>إصلاح أكواد Unicode الخام (u2014 وغيرها) التي كانت تظهر كنص</li>
+        <li>إضافة تلميح "اضغط للتفاصيل" على بطاقات الأذكار عند التحويم</li>
+        <li>إعادة زخرفة الزاوية العلوية على بطاقات العبادات</li>
+        <li>ربط بيانات الأذكار بالعداد بالكامل (لفظ كامل لكل ذكر)</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v2.1</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٤ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>إضافة أدعية غنية مفصّلة: المغفرة، الجنة، الذرية، الصحة، الثبات</li>
+        <li>نصوص أطول وأكثر تفصيلاً في الأيام والعبادات والبرنامج اليومي</li>
+        <li>الأذكار: اسم مختصر في البطاقة + لفظ كامل وشرح عند الضغط</li>
+        <li>تنبيه المتصفح: يظهر ٩ ثوان ثم يختفي — يوجّه لفتح الملف صح</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v2.0</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٤ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>جدول مواقيت الصلاة للأيام الأربعة + صلاة العيد ٦:٠٠ ص</li>
+        <li>حفظ عداد الذكر تلقائياً في الجهاز (localStorage)</li>
+        <li>نظام الحسنات وشريط التقدم ومراحل الإنجاز بألوان</li>
+        <li>ثيمان: زمردي وروحاني بنفسجي مع حفظ الاختيار</li>
+        <li>إصلاح active النافيجيشن عند التمرير التلقائي</li>
+        <li>إصلاح محاذاة الجداول على شاشات الموبايل</li>
+        <li>رفع أهداف العداد وتنظيم مراحل الإنجاز</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v1.2</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٣ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>تصحيح ترتيب الأيام: عرفة الثلاثاء والعيد الأربعاء</li>
+        <li>إضافة اليوم السابع (الأحد) كيوم تهيؤ واستعداد</li>
+        <li>إضافة الاسم المزخرف رَبْحي إبراهيم في الفوتر</li>
+        <li>إصلاح أزرار التنقل — كانت تتعارض مع window.scrollTo</li>
+      </ul>
+    </div>
+    <div class="cl-item">
+      <span class="cl-v">v1.0</span> <span style="font-size:.7rem;color:var(--txt-dim)">٢٢ مايو ٢٠٢٦</span>
+      <ul class="cl-list" style="margin-top:8px">
+        <li>الإصدار الأول — دليل شامل لأيام العشر</li>
+        <li>البرنامج اليومي، الأدعية، الأحاديث، الأذكار، التوبة</li>
+        <li>عداد الذكر التفاعلي، نجوم متحركة، خطوط عربية أصيلة</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="moon"></div>
+  <div class="badge-sm">دليل شامل — v2.5</div>
+  <h1>أيام النجاة<br>آخر أربعة أيام من العشر المباركة</h1>
+  <p class="hero-sub">الأحد ٧ — الاثنين ٨ — الثلاثاء ٩ عرفة — الأربعاء ١٠ العيد</p>
+  <div class="ayah-box">
+    وَيَذْكُرُوا اسْمَ اللَّهِ فِي أَيَّامٍ مَّعْلُومَاتٍ
+    <span class="ayah-ref">سورة الحج: ٢٨</span>
+  </div>
+</section>
+
+<!-- NAV -->
+<nav class="nav" id="mainNav">
+  <button class="nb on" onclick="navTo('days')">الأيام</button>
+  <button class="nb" onclick="navTo('prayer')">الصلاة</button>
+  <button class="nb" onclick="navTo('ibadah')">العبادات</button>
+  <button class="nb" onclick="navTo('schedule')">البرنامج</button>
+  <button class="nb" onclick="navTo('dhikr')">الأذكار</button>
+  <button class="nb" onclick="navTo('hadith')">الأحاديث</button>
+  <button class="nb" onclick="navTo('dua')">الأدعية</button>
+  <button class="nb" onclick="navTo('arafa')">يوم عرفة</button>
+  <button class="nb" onclick="navTo('tawba')">التوبة</button>
+  <button class="nb" onclick="navTo('billion')">مليار حسنة</button>
+  <button class="nb" onclick="navTo('counter')">عداد الذكر</button>
+</nav>
+
+<!-- DAYS -->
+<section class="sec rev" id="days">
+  <h2 class="sec-title">&#x1F319; الأيام الأربعة المباركة</h2>
+  <p class="sec-sub">قال رسول الله ﷺ: «ما من أيام العمل الصالح فيها أحب إلى الله من هذه الأيام»</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="days-grid">
+    <div class="day-card">
+      <div class="day-num">٧</div>
+      <div class="day-name">يوم التهيؤ</div>
+      <div class="day-date">الأحد ٢٤ مايو — ٧ ذي الحجة</div>
+      <div class="day-desc">يوم الاستعداد والنية الصادقة. ابدأ فيه بتجديد العهد مع الله — توبة نصوحة وعزم صادق. الصيام فيه مستحب ومقرّب. نظّف قلبك من الضغائن والشحناء، وتهيّأ روحياً لاستقبال أعظم أيام السنة. اكتب هذه الليلة قائمة دعائك ليوم عرفة وكل ما تريد أن تسأل الله.</div>
+    </div>
+    <div class="day-card">
+      <div class="day-num">٨</div>
+      <div class="day-name">يوم التروية</div>
+      <div class="day-date">الاثنين ٢٥ مايو — ٨ ذي الحجة</div>
+      <div class="day-desc">سُمّي يوم التروية لأن الحجاج كانوا يتروّون فيه الماء ويستعدون للرحيل إلى عرفة. صيامه مستحب. أكثر فيه من الذكر والتلاوة والصلاة على النبي ﷺ. انم باكراً الليلة لتستيقظ قبل الفجر وتستقبل أعظم يوم بقلب صافٍ وجسد مرتاح.</div>
+    </div>
+    <div class="day-card">
+      <div class="day-num">٩</div>
+      <div class="day-name">يوم عرفة &#x1F33F;</div>
+      <div class="day-date">الثلاثاء ٢٦ مايو — ٩ ذي الحجة</div>
+      <div class="day-desc">أعظم يوم في السنة على الإطلاق. يباهي الله ملائكته بعباده الصائمين الذاكرين. صومه يكفّر ذنوب سنتين كاملتين: الماضية والقادمة. من الزوال حتى الغروب موسم الدعاء الأعظم — يُغفر فيه لمن لا يُحصى من العباد. الشيطان فيه أصغر وأذلّ ما يكون طوال السنة.</div>
+    </div>
+    <div class="day-card eid">
+      <div class="day-num">١٠</div>
+      <div class="day-name">عيد الأضحى &#x1F38A;</div>
+      <div class="day-date">الأربعاء ٢٧ مايو — ١٠ ذي الحجة</div>
+      <div class="day-desc">أعظم الأيام عند الله — يوم النحر. صلاة العيد الساعة ٦:٠٠ ص. يوم فرح وعبادة وذكر وأضحية وعطاء. لا يُصام فيه. التكبير المقيّد يبدأ من فجر عرفة حتى عصر آخر أيام التشريق. شارك أهلك الفرح وأوصل من الأضحية لجيرانك ومحتاجيك.</div>
+    </div>
+  </div>
+  <div class="hl">💡 <strong style="color:var(--gold)">تذكّر:</strong> هذه الأيام الثلاثة هي فرصة تعويض ما فات من الأيام الستة السابقة. لا يأس من رحمة الله، فبابه مفتوح. من جاء بالإخلاص والإقبال وجد ربه كريماً رحيماً. كل ثانية من هذه الأيام وزنها عند الله عظيم. قال تعالى: «وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا» — كل خطوة نحو الله يقابلها الله بعشر خطوات نحوك.</div>
+</section>
+
+<!-- PRAYER -->
+<section class="sec rev" id="prayer">
+  <h2 class="sec-title">&#x1F54C; مواقيت الصلاة</h2>
+  <p class="sec-sub">الأيام الأربعة المباركة — ذي الحجة ١٤٤٧هـ — الأذان الثاني (الصحيح)</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="tbl-wrap">
+    <table class="ptbl">
+      <thead><tr>
+        <th>اليوم</th>
+        <th class="c-fajr">الفجر<br><small style="font-size:.62rem;opacity:.8">أذان١ / أذان٢</small></th>
+        <th>الشروق</th>
+        <th class="c-dhr">الظهر</th>
+        <th class="c-asr">العصر</th>
+        <th class="c-mgr">المغرب</th>
+        <th class="c-isha">العشاء</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td class="dlbl">الأحد ٢٤/٥<br><small style="color:var(--txt-dim);font-size:.68rem">٧ ذي الحجة</small></td>
+          <td class="c-fajr">03:27<br><small style="color:var(--em-pale);font-size:.65rem">أذان٢: 03:57</small></td>
+          <td>05:41</td><td class="c-dhr">12:39</td><td class="c-asr">16:18</td>
+          <td class="c-mgr">19:40</td><td class="c-isha">21:09</td>
+        </tr>
+        <tr>
+          <td class="dlbl">الاثنين ٢٥/٥<br><small style="color:var(--txt-dim);font-size:.68rem">٨ — التروية</small></td>
+          <td class="c-fajr">03:26<br><small style="color:var(--em-pale);font-size:.65rem">أذان٢: 03:56</small></td>
+          <td>05:41</td><td class="c-dhr">12:40</td><td class="c-asr">16:19</td>
+          <td class="c-mgr">19:41</td><td class="c-isha">21:10</td>
+        </tr>
+        <tr class="arafa">
+          <td class="dlbl">🌿 الثلاثاء ٢٦/٥<br><small style="font-size:.68rem">٩ — يوم عرفة</small></td>
+          <td class="c-fajr">03:25<br><small style="color:var(--em-pale);font-size:.65rem">أذان٢: 03:55</small></td>
+          <td>05:41</td><td class="c-dhr">12:40</td><td class="c-asr">16:19</td>
+          <td class="c-mgr">19:41</td><td class="c-isha">21:11</td>
+        </tr>
+        <tr class="eid">
+          <td class="dlbl">🎊 الأربعاء ٢٧/٥<br><small style="font-size:.68rem">١٠ — العيد</small></td>
+          <td class="c-fajr">03:25<br><small style="color:var(--em-pale);font-size:.65rem">أذان٢: 03:55</small></td>
+          <td>05:40</td><td class="c-dhr">12:40</td><td class="c-asr">16:19</td>
+          <td class="c-mgr">19:42</td><td class="c-isha">21:12</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="text-align:center;margin-top:14px">
+    <span class="eid-badge">&#x1F38A; صلاة عيد الأضحى المبارك — الأربعاء ٢٧ مايو الساعة 6:00 صباحاً</span>
+  </div>
+  <p style="text-align:center;font-size:.72rem;color:var(--txt-dim);margin-top:8px">* عمود الفجر يعرض الأذان الأول / الأذان الثاني (الصلاة) — المصدر: مواقيت قطاع غزة ١٤٤٧هـ</p>
+</section>
+
+<!-- IBADAH -->
+<section class="sec rev" id="ibadah">
+  <h2 class="sec-title">&#x1F54C; العبادات والأعمال الصالحة</h2>
+  <p class="sec-sub">كل عمل صالح في هذه الأيام أحب إلى الله من أي وقت آخر في العام — حتى الجهاد في سبيل الله</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="grid2">
+    <div class="card"><span class="card-icon">&#x1F319;</span><div class="card-title">الصيام</div><div class="card-body"><strong>يوم ٧ و٨:</strong> صيامهما مستحب ومقرّب إلى الله. <strong>يوم عرفة ٩:</strong> قال ﷺ: «أحتسب على الله أن يكفّر السنة التي قبله والتي بعده» — رواه مسلم. <strong>يوم العيد ١٠:</strong> لا يجوز الصيام، يوم فرح وعبادة وأضحية وذكر.</div></div>
+    <div class="card"><span class="card-icon">&#x1F4D6;</span><div class="card-title">قراءة القرآن الكريم</div><div class="card-body">ما بين الفجر والشروق أفضل أوقات التلاوة. اقرأ بتدبر وحضور قلب ولو آيات قليلة. <strong>سورة الإخلاص ١٠ مرات</strong> تعدل ختمة كاملة. <strong>سورة الكهف</strong> ليلة الجمعة وفجرها نور بين الجمعتين.</div></div>
+    <div class="card"><span class="card-icon">&#x1F932;</span><div class="card-title">الصلوات والنوافل</div><div class="card-body"><strong>راتبة الفجر:</strong> «خيرٌ من الدنيا وما فيها» — رواه مسلم. <strong>الجلوس بعد الفجر حتى الشروق:</strong> يعدل حجة وعمرة تامة. <strong>الضحى:</strong> ركعتان تعدلان صدقة على ٣٦٠ مفصل. <strong>قيام الليل:</strong> ولو ركعتين — الثلث الأخير أشرف الأوقات.</div></div>
+    <div class="card"><span class="card-icon">&#x1F4FF;</span><div class="card-title">الذكر والتكبير</div><div class="card-body"><strong>التكبير المطلق</strong> جهراً في الطرقات والبيوت والأسواق — أحيِ هذه السنة. <strong>الباقيات الصالحات</strong> (سبحان الله والحمد لله ولا إله إلا الله والله أكبر) أحبّ إلى الله من الدنيا وما فيها. أكثر من الذكر في كل لحظة فراغ.</div></div>
+    <div class="card"><span class="card-icon">&#x1F49D;</span><div class="card-title">الصدقة والإنفاق</div><div class="card-body">الصدقة في هذه الأيام مضاعفة الأجر. أنفق ولو قليلاً كل يوم — درهم بنية صادقة يثقل الميزان. <strong>أفضل الصدقة:</strong> إطعام الطعام وكفالة يتيم وإدخال السرور على مسلم ومساعدة محتاج.</div></div>
+    <div class="card"><span class="card-icon">&#x1F411;</span><div class="card-title">الأضحية</div><div class="card-body">شعيرة عظيمة تقرّب إلى الله. أحسن اختيار أضحيتك. قل عند الذبح: «بسم الله والله أكبر، اللهم هذا منك وإليك، اللهم تقبّل مني». أرسل من الأضحية لجيرانك ومحتاجيك. <strong>من أراد الأضحية</strong> فلا يأخذ من شعره أو أظافره شيئاً حتى يذبح.</div></div>
+    <div class="card"><span class="card-icon">&#x1F91D;</span><div class="card-title">صلة الأرحام والمصالحة</div><div class="card-body">اتصل بوالديك وأرحامك ولو بكلمة محبة. صالح من بينك وبينه خلاف — التوبة من القطيعة في هذه الأيام لها وقعٌ عظيم. «من أحبّ أن يُبسط له في رزقه ويُنسأ له في أثره فليصل رحمه» — متفق عليه.</div></div>
+    <div class="card"><span class="card-icon">&#x1F4AD;</span><div class="card-title">التفكر والمحاسبة</div><div class="card-body">خصص وقتاً كل يوم للتفكر في نعم الله عليك والاعتراف بتقصيرك. <strong>اكتب نيتك</strong> وما ستتغير فيه بعد هذه الأيام. التغيير الحقيقي يبدأ بقرار صادق أمام الله.</div></div>
+    <div class="card"><span class="card-icon">🙏</span><div class="card-title">الدعاء والتضرع</div><div class="card-body"><strong>أفضل أوقات الدعاء:</strong> جوف الليل، قبل الإفطار للصائم، بعد الصلوات المفروضة، يوم عرفة من الفجر حتى الغروب، آخر ساعة من يوم الجمعة.<br><br><strong>آداب الدعاء:</strong> الطهارة، استقبال القبلة، رفع اليدين، البدء بالحمد والصلاة على النبي ﷺ، الإلحاح واليقين بالإجابة.</div></div>
+    <div class="card"><span class="card-icon">✂️</span><div class="card-title">ترك الشعر والأظافر</div><div class="card-body">قال ﷺ: «إذا دخلت العشرُ وأراد أحدُكم أن يُضحِّيَ، فلا يمسَّ من شعرِهِ وبشرِهِ شيئاً»<br><br>من أراد أن يضحي فلا يأخذ من شعره أو أظافره شيئاً من دخول ذي الحجة حتى يذبح أضحيته. هذا خاص بصاحب الأضحية.</div></div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="sec rev" id="schedule">
+  <h2 class="sec-title">&#x1F4C5; البرنامج اليومي المقترح</h2>
+  <p class="sec-sub">استغل كل ساعة — والله يعلم النية ويضاعف الأجر لمن أقبل بصدق</p>
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="sch-day">
+    <div class="sch-hdr"><div class="sch-title">الأحد — ٧ ذي الحجة (يوم التهيؤ)</div><div class="sch-sub">ابدأ بنية صادقة وتجديد العهد مع الله</div></div>
+    <div class="sch-tbl">
+      <div class="slot"><div class="slot-time">السحر</div><div class="slot-body"><strong>قيام وتوبة واستغفار</strong><span>استيقظ مبكراً ولو لربع ساعة. تضرع بين يدي الله واستغفر على ذنوبك. هذا الوقت يُغير الله فيه حال العباد. نيّة صيام يوم التروية غداً.</span></div><div class="slot-pri"><span class="pri h">مميز</span></div></div>
+      <div class="slot"><div class="slot-time">الفجر</div><div class="slot-body"><strong>فجر + جلوس حتى الشروق</strong><span>صلّ ركعتي راتبة الفجر قبل الفريضة، ثم اجلس تذكر الله وتقرأ القرآن حتى تشرق الشمس ثم صلّ ركعتين — يعدل حجة وعمرة تامة. هذا العمل كنز لا يُقدَّر.</span></div><div class="slot-pri"><span class="pri h">لا تفوّته</span></div></div>
+      <div class="slot"><div class="slot-time">الشروق</div><div class="slot-body"><strong>ركعتا الإشراق + التلاوة</strong><span>بعد ارتفاع الشمس بنحو ١٥ دقيقة صلّ ركعتين. ثم تلاوة القرآن بتدبر وهدوء.</span></div><div class="slot-pri"><span class="pri m">سنة</span></div></div>
+      <div class="slot"><div class="slot-time">الضحى</div><div class="slot-body"><strong>صلاة الضحى (٤-٨ ركعات)</strong><span>صلّ ٢ إلى ٨ ركعات ضحى بعد ارتفاع الشمس. ثم تلاوة بتدبر وهدوء. اكتب هذا الوقت قائمة دعاء يوم عرفة — اذكر كل أمنياتك الدنيوية والأخروية.</span></div><div class="slot-pri"><span class="pri m">سنة</span></div></div>
+      <div class="slot"><div class="slot-time">الظهر</div><div class="slot-body"><strong>ظهر + راتبتها</strong><span>٤ ركعات قبل + ٢ بعد. استثمر فترة الراحة بالذكر والاستغفار لا باللهو والجوال.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">العصر</div><div class="slot-body"><strong>عصر + ذكر وتلاوة حتى المغرب</strong><span>«من صلى قبل العصر أربعاً رحمه الله». بعد العصر وقت ثمين — اقرأ أو سبّح أو استغفر ولا تُهدره في الجوال.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">المغرب</div><div class="slot-body"><strong>إفطار + مغرب + راتبتها</strong><span>دعاء الإفطار مستجاب: «اللهم لك صمت وعلى رزقك أفطرت». ركعتا راتبة المغرب بعد الصلاة مباشرة.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">العشاء</div><div class="slot-body"><strong>عشاء + وتر + محاسبة</strong><span>لا تنم قبل الوتر ولو ركعة. جلسة قصيرة مع الله قبل النوم: استغفر ٣ مرات، ادعُ، راجع يومك. انم باكراً.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+    </div>
+  </div>
+
+  <div class="sch-day">
+    <div class="sch-hdr"><div class="sch-title">الاثنين — ٨ ذي الحجة (يوم التروية)</div><div class="sch-sub">تهيّؤ كامل — الليلة أنت وحيد مع الله</div></div>
+    <div class="sch-tbl">
+      <div class="slot"><div class="slot-time">السحر</div><div class="slot-body"><strong>قيام الليل + سحور الصائمين</strong><span>استيقظ في الثلث الأخير من الليل. هذا أشرف وقت يُقبل الله فيه على عبده. ابكِ وتضرع وادعُ بما شئت. نيّة الصيام.</span></div><div class="slot-pri"><span class="pri h">مميز</span></div></div>
+      <div class="slot"><div class="slot-time">الفجر</div><div class="slot-body"><strong>فجر + جلوس حتى الشروق</strong><span>لا تنم بعد الفجر هذه الأيام. أثمن ٢٠ دقيقة في يومك. ذكر وتلاوة واستغفار وصلاة على النبي ﷺ.</span></div><div class="slot-pri"><span class="pri h">لا تفوّته</span></div></div>
+      <div class="slot"><div class="slot-time">الضحى</div><div class="slot-body"><strong>ضحى + ذكر مستمر</strong><span>التكبير والتهليل والتسبيح في كل تنقل — في السيارة وعلى الطريق وفي البيت. لا يكن لسانك فارغاً.</span></div><div class="slot-pri"><span class="pri m">سنة</span></div></div>
+      <div class="slot"><div class="slot-time">الظهر</div><div class="slot-body"><strong>ظهر + تلاوة + صلاة على النبي</strong><span>أكثر من الصلاة على النبي ﷺ في هذا اليوم — كل صلاة عليه تعود بعشر صلوات من الله.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">العصر</div><div class="slot-body"><strong>عصر + ذكر حتى المغرب</strong><span>هذا الوقت ثمين — لا تُهدره في الجوال. سبّح واستغفر وادعُ.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">المغرب</div><div class="slot-body"><strong>إفطار + مغرب</strong><span>دعاء الإفطار. اشكر الله على يوم التروية وتوقّع خيراً من يوم عرفة غداً.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">الليل</div><div class="slot-body"><strong>وتر + مراجعة قائمة الدعاء + نم باكراً</strong><span>راجع قائمة دعاء عرفة وأضف ما نسيته. نم باكراً لتستيقظ قبل الفجر — غداً أعظم أيامك.</span></div><div class="slot-pri"><span class="pri h">مهم</span></div></div>
+    </div>
+  </div>
+
+  <div class="sch-day">
+    <div class="sch-hdr arafa"><div class="sch-title">&#x1F33F; الثلاثاء — ٩ ذي الحجة (يوم عرفة)</div><div class="sch-sub">أعظم يوم في السنة — كن فيه كله لله وحده</div></div>
+    <div class="sch-tbl">
+      <div class="slot"><div class="slot-time">الثلث الأخير</div><div class="slot-body"><strong>قيام الليل + سحور + دعاء</strong><span>استيقظ مبكراً جداً. هذا أشرف وقت — الله ينزل إلى السماء الدنيا يسأل: من يدعوني فأستجيب له؟ ابكِ وتضرع وأنت في الظلام. نيّة الصيام.</span></div><div class="slot-pri"><span class="pri h">لا تفوّته</span></div></div>
+      <div class="slot"><div class="slot-time">الفجر</div><div class="slot-body"><strong>فجر عرفة + جلوس حتى الشروق ثم ركعتان</strong><span>من صلى الفجر ثم جلس يذكر الله حتى الشروق ثم صلى ركعتين — كتب الله له أجر حجة وعمرة تامة تامة. لا تفوّت هذا مهما كلّفك.</span></div><div class="slot-pri"><span class="pri h">لا تفوّته</span></div></div>
+      <div class="slot"><div class="slot-time">الشروق — الزوال</div><div class="slot-body"><strong>تلاوة + ذكر + صلاة على النبي ﷺ</strong><span>كن في حال ذكر دائم. أكثر من: لا إله إلا الله وحده لا شريك له... والتسبيح والتحميد والتكبير والصلاة على النبي. لا تُهدر لحظة في غير ذكر الله.</span></div><div class="slot-pri"><span class="pri h">مميز</span></div></div>
+      <div class="slot"><div class="slot-time">الزوال — الغروب</div><div class="slot-body"><strong>موسم الدعاء الأعظم — ارفع يديك ولا تُنزلهما</strong><span>من الزوال حتى الغروب: هذا أعظم وقت للدعاء في السنة كلها. ارفع يديك وادعُ للنفس والأهل والوالدين والمسلمين. اسأل الله المغفرة والعتق من النار ودخول الجنة وكل أمنية. البكاء في هذا الوقت علامة القبول.</span></div><div class="slot-pri"><span class="pri h">لا تفوّته</span></div></div>
+      <div class="slot"><div class="slot-time">المغرب</div><div class="slot-body"><strong>إفطار + مغرب + شكر وحمد</strong><span>لحظة الإفطار دعاء مستجاب — ادعُ قبل أن تفطر. اشكر الله على توفيقه ليوم عرفة. هذا من أعظم النعم.</span></div><div class="slot-pri"><span class="pri f">فرض</span></div></div>
+      <div class="slot"><div class="slot-time">الليل</div><div class="slot-body"><strong>وتر + تكبير + استغفار + نم باكراً للعيد</strong><span>ابكِ شكراً وتوبة واحمد الله على يوم عرفة. أكثر من التكبير. نم باكراً — صلاة العيد الساعة ٦:٠٠ ص.</span></div><div class="slot-pri"><span class="pri h">مميز</span></div></div>
+    </div>
+  </div>
+
+  <div class="sch-day">
+    <div class="sch-hdr arafa"><div class="sch-title">&#x1F38A; الأربعاء — ١٠ ذي الحجة (عيد الأضحى)</div><div class="sch-sub">أعظم أيام الله — فرح وعبادة وذكر وعطاء</div></div>
+    <div class="sch-tbl">
+      <div class="slot"><div class="slot-time">قبل الفجر</div><div class="slot-body"><strong>تكبير جهري + اغتسال + تزيّن</strong><span>الاغتسال يوم العيد سنة. لبس أحسن الثياب. ابدأ التكبير من البيت وفي الطريق: «الله أكبر الله أكبر لا إله إلا الله الله أكبر الله أكبر ولله الحمد».</span></div><div class="slot-pri"><span class="pri h">مميز</span></div></div>
+      <div class="slot"><div class="slot-time">6:00 ص</div><div class="slot-body"><strong>&#x1F38A; صلاة العيد</strong><span>لا تفوّتها بأي ثمن. استمع للخطبة بتأمل وحضور قلب. بعدها: التهنئة بتقبّل الله منا ومنكم، وصلة الأرحام وزيارة الأقارب.</span></div><div class="slot-pri"><span class="pri f">واجبة</span></div></div>
+      <div class="slot"><div class="slot-time">الضحى</div><div class="slot-body"><strong>ذبح الأضحية</strong><span>قل: «بسم الله والله أكبر، اللهم هذا منك وإليك، اللهم تقبّل مني». إن ذبحت عن أهلك قل: «تقبّل من آل فلان». أرسل من الأضحية للجيران والفقراء والأقارب.</span></div><div class="slot-pri"><span class="pri h">مؤكدة</span></div></div>
+      <div class="slot"><div class="slot-time">قبل الزوال</div><div class="slot-body"><strong>ذبح الأضحية</strong><span>قل بسم الله والله أكبر. ادعُ عند الذبح: «اللهم هذا منك وإليك، تقبّل من آل فلان». لا تأخذ من شعرك أو أظافرك إن لم تكن أخذت بعد.</span></div><div class="slot-pri"><span class="pri h">سنة مؤكدة</span></div></div>
+      <div class="slot"><div class="slot-time">طوال اليوم</div><div class="slot-body"><strong>التكبير المقيّد بعد كل صلاة</strong><span>بعد كل صلاة مفروضة من فجر يوم عرفة حتى عصر ١٣ ذي الحجة. لا تنسَ هذه الشعيرة.</span></div><div class="slot-pri"><span class="pri m">سنة</span></div></div>
+      <div class="slot"><div class="slot-time">المساء</div><div class="slot-body"><strong>صدقة + إطعام + فرح مشروع</strong><span>العيد فرح وسرور ومشاركة. أفرح أهلك وجيرانك ومحتاجيك. الفرح المشروع في العيد عبادة وشكر لله.</span></div><div class="slot-pri"><span class="pri m">مستحب</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DHIKR -->
+<section class="sec rev" id="dhikr">
+  <h2 class="sec-title">&#x1F4FF; الأذكار والتسبيحات</h2>
+  <p class="sec-sub">اضغط على أي ذكر لترى لفظه الكامل وفضله — ليلجّ لسانك بها في كل لحظة</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="dhkr-grid" id="dhkrGrid">
+    <div class="dhkr-card" onclick="showDhikrDetail(0)"><div class="dhkr-mn">أفضل ما يقال يوم عرفة</div><div class="dhkr-ar" style="font-size:1rem">لا إله إلا الله وحده...</div><span class="dhkr-cnt">١٠٠+ مرة</span><span class="dhkr-rwd">✦ أحب الكلام إلى الله</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(1)"><div class="dhkr-mn">التكبير المشروع في العشر</div><div class="dhkr-ar" style="font-size:1rem">الله أكبر الله أكبر...</div><span class="dhkr-cnt">في كل وقت جهراً</span><span class="dhkr-rwd">✦ يُجهر به في الأسواق</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(2)"><div class="dhkr-mn">الباقيات الصالحات</div><div class="dhkr-ar" style="font-size:1rem">سبحان الله والحمد لله...</div><span class="dhkr-cnt">١٠٠ صباحاً ومساءً</span><span class="dhkr-rwd">✦ أحبّ إلى الله من الدنيا</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(3)"><div class="dhkr-mn">تسبيح خفيف ثقيل في الميزان</div><div class="dhkr-ar" style="font-size:1rem">سبحان الله وبحمده...</div><span class="dhkr-cnt">١٠٠ مرة</span><span class="dhkr-rwd">✦ تحطّ الخطايا كزبد البحر</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(4)"><div class="dhkr-mn">الاستغفار العظيم</div><div class="dhkr-ar" style="font-size:1rem">أستغفر الله العظيم...</div><span class="dhkr-cnt">١٠٠ مرة يومياً</span><span class="dhkr-rwd">✦ يمحو السيئات وينبت الحسنات</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(5)"><div class="dhkr-mn">تسبيح عظيم بكلمات قليلة</div><div class="dhkr-ar" style="font-size:1rem">سبحان الله وبحمده عدد خلقه...</div><span class="dhkr-cnt">٣ مرات صباحاً</span><span class="dhkr-rwd">✦ يعدل تسبيح يوم كامل</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(6)"><div class="dhkr-mn">دعاء جامع للدنيا والآخرة</div><div class="dhkr-ar" style="font-size:1rem">ربنا آتنا في الدنيا حسنة...</div><span class="dhkr-cnt">دبر كل صلاة</span><span class="dhkr-rwd">✦ جمع خيري الدنيا والآخرة</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(7)"><div class="dhkr-mn">سيد الاستغفار</div><div class="dhkr-ar" style="font-size:1rem">اللهم أنت ربي لا إله إلا أنت...</div><span class="dhkr-cnt">صباحاً ومساءً</span><span class="dhkr-rwd">✦ من مات قائلها دخل الجنة</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(8)"><div class="dhkr-mn">الحوقلة — كنز من كنوز الجنة</div><div class="dhkr-ar" style="font-size:1rem">لا حول ولا قوة إلا بالله...</div><span class="dhkr-cnt">١٠٠ مرة</span><span class="dhkr-rwd">✦ دواء من ٩٩ داء أهونها الهم</span></div>
+    <div class="dhkr-card" onclick="showDhikrDetail(9)"><div class="dhkr-mn">الصلاة على النبي ﷺ</div><div class="dhkr-ar" style="font-size:1rem">اللهم صل وسلم وبارك على نبينا محمد</div><span class="dhkr-cnt">٢٠٠ مرة</span><span class="dhkr-rwd">✦ ١٠ صلوات من الله ورُفعت ١٠ درجات</span></div>
+  </div>
+
+  <!-- DHIKR DETAIL BOX -->
+  <div class="dhkr-detail" id="dhkrDetail">
+    <div class="dhkr-detail-title" id="dhkrDetailTitle"></div>
+    <div class="dhkr-detail-text" id="dhkrDetailText"></div>
+    <div class="dhkr-detail-info" id="dhkrDetailInfo"></div>
+    <button class="dhkr-detail-close" onclick="closeDhikrDetail()">✕ إغلاق</button>
+  </div>
+</section>
+
+<!-- HADITH -->
+<section class="sec rev" id="hadith">
+  <h2 class="sec-title">&#x1F4DC; الأحاديث وآثار الصحابة</h2>
+  <p class="sec-sub">ثبّت يقينك بكلام المصطفى ﷺ — فكل كلمة منه نور وهداية</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="hadith-list">
+    <div class="hadith"><div class="hadith-q">"</div><div class="hadith-txt">مَا مِنْ أَيَّامٍ الْعَمَلُ الصَّالِحُ فِيهَا أَحَبُّ إِلَى اللَّهِ مِنْ هَذِهِ الأَيَّامِ — يَعْنِي أَيَّامَ الْعَشْرِ. قَالُوا: يَا رَسُولَ اللَّهِ، وَلاَ الْجِهَادُ فِي سَبِيلِ اللَّهِ؟ قَالَ: وَلاَ الْجِهَادُ فِي سَبِيلِ اللَّهِ، إِلاَّ رَجُلٌ خَرَجَ بِنَفْسِهِ وَمَالِهِ فَلَمْ يَرْجِعْ مِنْ ذَلِكَ بِشَيْءٍ</div><div class="hadith-src">رواه البخاري</div></div>
+    <div class="hadith"><div class="hadith-q">"</div><div class="hadith-txt">صِيَامُ يَوْمِ عَرَفَةَ، أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ</div><div class="hadith-src">رواه مسلم</div></div>
+    <div class="hadith"><div class="hadith-q">"</div><div class="hadith-txt">مَا رُئِيَ الشَّيْطَانُ يَوْمًا هُوَ فِيهِ أَصْغَرُ، وَلاَ أَدْحَرُ، وَلاَ أَحْقَرُ، وَلاَ أَغْيَظُ مِنْهُ فِي يَوْمِ عَرَفَةَ، وَمَا ذَاكَ إِلاَّ لِمَا يَرَى مِنْ تَنَزُّلِ الرَّحْمَةِ، وَتَجَاوُزِ اللَّهِ عَنِ الذُّنُوبِ الْعِظَامِ</div><div class="hadith-src">رواه مالك في الموطأ</div></div>
+    <div class="hadith"><div class="hadith-q">"</div><div class="hadith-txt">إِنَّ اللَّهَ يُبَاهِي بِأَهْلِ عَرَفَاتٍ مَلاَئِكَتَهُ، فَيَقُولُ: انْظُرُوا إِلَى عِبَادِي، أَتَوْنِي شُعْثاً غُبْراً مِنْ كُلِّ فَجٍّ عَمِيقٍ</div><div class="hadith-src">رواه أحمد وابن حبان — صحيح</div></div>
+    <div class="hadith"><div class="hadith-q">"</div><div class="hadith-txt">أَفْضَلُ مَا قُلْتُهُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي عَشِيَّةَ عَرَفَةَ: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</div><div class="hadith-src">رواه الترمذي — حسن</div></div>
+    <div class="hadith sahabi"><div class="hadith-q">"</div><div class="hadith-txt">كَانَ ابْنُ عُمَرَ وَأَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُمَا يَخْرُجَانِ إِلَى السُّوقِ فِي أَيَّامِ الْعَشْرِ يُكَبِّرَانِ، وَيُكَبِّرُ النَّاسُ بِتَكْبِيرِهِمَا</div><div class="hadith-src">رواه البخاري تعليقاً — أثر الصحابة</div></div>
+    <div class="hadith sahabi"><div class="hadith-q">"</div><div class="hadith-txt">كَانَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ يُكَبِّرُ فِي قُبَّتِهِ بِمِنًى فَيَسْمَعُهُ أَهْلُ الْمَسْجِدِ فَيُكَبِّرُونَ، وَيُكَبِّرُ أَهْلُ السُّوقِ حَتَّى تَرْتَجَّ مِنًى تَكْبِيراً</div><div class="hadith-src">رواه البخاري تعليقاً — أثر الصحابة</div></div>
+    <div class="hadith"><div class="hadith-q">"</div><div class="hadith-txt">إِنَّ أَعْظَمَ الأَيَّامِ عِنْدَ اللَّهِ يَوْمُ النَّحْرِ، ثُمَّ يَوْمُ الْقَرِّ</div><div class="hadith-src">رواه أبو داود والنسائي — صحيح</div></div>
+  </div>
+</section>
+
+<!-- DUA -->
+<section class="sec rev" id="dua">
+  <h2 class="sec-title">&#x1F932; الأدعية الغنية لهذه الأيام</h2>
+  <p class="sec-sub">لمن لا يعرف ماذا يقول — اقرأ هذه الأدعية وارفع يديك، فإن الله يستحي أن يردّ عبده خائباً</p>
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F31F; أفضل دعاء يوم عرفة — أكثر منه من الزوال حتى الغروب</span><div class="dua-ar">لَا إلَهَ إلَّا اللهُ وَحدَهُ لَا شَريكَ لَهُ، لَهُ المُلكُ وَلَهُ الحَمدُ، وَهُوَ عَلَى كُلِّ شَيءٍ قَديرٌ</div><div class="dua-mn">قال النبي ﷺ: «أفضل الدعاء دعاء يوم عرفة، وأفضل ما قلت أنا والنبيون من قبلي هذا الذكر» — رواه الترمذي. كرّره مئات المرات من الزوال حتى تغرب الشمس.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F917; دعاء المغفرة الشاملة — للذنوب كلها</span><div class="dua-ar">اللَّهُمَّ إنَّكَ عَفُوٌّ كَريمٌ تُحِبُّ العَفوَ فَاعفُ عَنِّي</div><div class="dua-mn">علّمه النبي ﷺ لعائشة رضي الله عنها حين سألته: ما أقول في ليلة القدر؟ — رواه الترمذي وهو صحيح. ضعه على لسانك في كل لحظة هذه الأيام وفي كل سجود وبعد كل صلاة. الله عفوٌّ يحب أن يعفو، فكيف إذا طلبت منه العفو في أعظم أيام السنة؟</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F90D; سيد الاستغفار — من قاله موقناً وجبت له الجنة</span><div class="dua-ar">اللَّهُمَّ أَنتَ رَبِّي لَا إلَهَ إلَّا أَنتَ، خَلَقتَنِي وَأَنَا عَبدُكَ، وَأَنَا عَلَى عَهدِكَ وَوَعدِكَ مَا استَطَعتُ، أَعوذُ بِكَ مِن شَرِّ مَا صَنَعتُ، أَبوءُ لَكَ بِنِعمَتِكَ عَلَيَّ، وَأَبوءُ بِذَنبِي فَاغفِر لِي فَإنَّهُ لَا يَغفِرُ الذُّنوبَ إلَّا أَنتَ</div><div class="dua-mn">قال ﷺ: «من قالها في النهار موقناً بها فمات من يومه قبل أن يمسي فهو من أهل الجنة، ومن قالها في الليل موقناً بها فمات من ليلته فهو من أهل الجنة» — رواه البخاري. قلها كل صباح وكل مساء.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F4A5; دعاء العتق من النار — لمن يخشى عذاب الله</span><div class="dua-ar">اللَّهُمَّ إنِّي أَعوذُ بِكَ مِنَ النَّارِ وَمِنَ عَذَابِ النَّارِ، وَأَعوذُ بِكَ مِنَ الفِتَنِ مَا ظَهَرَ مِنهَا وَمَا بَطَنَ.<br>اللَّهُمَّ أَجِرنِي مِنَ النَّارِ</div><div class="dua-mn">قال ﷺ: «من سأل الله الجنة ثلاث مرات قالت الجنة: اللهم أدخله الجنة، ومن استعاذ بالله من النار ثلاث مرات قالت النار: اللهم أعذه مني» — رواه الترمذي. كرّره ثلاث مرات وأنت تستشعر معناه.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F30F; دعاء طلب الجنة والقرب من الله</span><div class="dua-ar">اللَّهُمَّ إنِّي أَسأَلُكَ الجَنَّةَ وَمَا قَرَّبَ إلَيهَا مِن قَولٍ أَو عَمَلٍ، وَأَعوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إلَيهَا مِن قَولٍ أَو عَمَلٍ</div><div class="dua-mn">دعاء جامع يسأل الله فيه الجنة بكل طرقها والعياذ من النار بكل أسبابها. قله في السجود وبعد التشهد وفي يوم عرفة. الله كريم لا يردّ من سأله.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F49D; دعاء جامع للدنيا والآخرة — كان النبي ﷺ يكثر منه</span><div class="dua-ar">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div><div class="dua-mn">سورة البقرة: ٢٠١. كان النبي ﷺ يكثر من هذا الدعاء لأنه جمع خير الدنيا والآخرة في كلمات قليلة. قله دبر كل صلاة وفي يوم عرفة مراراً.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467; دعاء الذرية والأهل والوالدين</span><div class="dua-ar">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَاماً<br><br>رَبِّ اجْعَلْنِي مُقِيمَ الصَّلاَةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ<br><br>اللَّهُمَّ اغفِر لِي وَلِوَالِدَيَّ وَارحَمهُمَا كَمَا رَبَّيَانِي صَغِيرَاً</div><div class="dua-mn">لا تنسَ في يوم عرفة أن تدعو لوالديك وزوجك وأبنائك وذريتك. دعاء الإنسان لأهله يُستجاب لأن قلبه صادق. قل لكل من تحب اسمه بين يدي الله.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F3E5; دعاء الصحة والعافية والرزق</span><div class="dua-ar">اللَّهُمَّ إنِّي أَسأَلُكَ العَفوَ وَالعَافِيَةَ فِي الدُّنيَا وَالآخِرَةِ<br><br>اللَّهُمَّ إنِّي أَسأَلُكَ عِلماً نَافِعاً وَرِزقاً طَيِّبَاً وَعَمَلاً مُتَقَبَّلاً<br><br>اللَّهُمَّ اكفِنِي بِحَلَالِكَ عَن حَرَامِكَ وَأَغنِنِي بِفَضلِكَ عَمَّن سِوَاكَ</div><div class="dua-mn">قال ﷺ: «ما سُئل الله شيئاً أحبّ إليه من العافية» — رواه الترمذي. لا تنسَ أن تسأل الله العافية والرزق الحلال والعلم النافع — هذه من أعظم نعم الدنيا.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x2764;&#xFE0F; دعاء الثبات على الإيمان وحسن الخاتمة</span><div class="dua-ar">يَا مُقَلِّبَ القُلوبِ ثَبِّت قَلبِي عَلَى دِينِكَ<br><br>اللَّهُمَّ إنِّي أَسأَلُكَ حُسنَ الخَاتِمَةِ، وَأَعوذُ بِكَ مِن سُوءِ الخَاتِمَةِ<br><br>اللَّهُمَّ اجعَل خَيرَ عُمُرِي آخِرَهُ، وَخَيرَ عَمَلِي خَواتِمَهُ، وَخَيرَ أَيَّامِي يَومَ أَلقَاكَ</div><div class="dua-mn">كان النبي ﷺ يُكثر من «يا مقلّب القلوب ثبّت قلبي على دينك» — رواه الترمذي. الثبات على الإيمان حتى الموت هو أعظم ما نسأله. اطلبه في يوم عرفة بإلحاح وبكاء.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x2728; دعاء القبول — اختم به كل جلسة عبادة</span><div class="dua-ar">رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ</div><div class="dua-mn">دعاء إبراهيم وإسماعيل عليهما السلام حين رفعا القواعد من البيت — سورة البقرة ١٢٧-١٢٨. اختم به كل صلاة وكل جلسة دعاء وكل عبادة تنتهي منها.</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F54A;&#xFE0F; دعاء عند ذبح الأضحية</span><div class="dua-ar">بِسمِ اللهِ، وَاللهُ أَكبَرُ، اللَّهُمَّ هَذَا مِنكَ وَإلَيكَ، اللَّهُمَّ تَقَبَّل مِنِّي</div><div class="dua-mn">يُقال عند الذبح — رواه مسلم. إن ذبح عن غيره قال: «اللهم تقبّل من آل فلان».</div></div>
+
+  <div class="dua"><span class="dua-lbl">&#x1F38A; تهنئة العيد المأثورة عن الصحابة</span><div class="dua-ar">تَقَبَّلَ اللهُ مِنَّا وَمِنكُم، وَجَعَلَنَا اللهُ وَإيَّاكُم مِنَ العَائِدِينَ الفَائِزِينَ</div><div class="dua-mn">قلها لكل من تلقاه يوم العيد. مأثور عن الصحابة رضي الله عنهم.</div></div>
+</section>
+
+<!-- ARAFA -->
+<section class="sec rev" id="arafa">
+  <h2 class="sec-title">&#x1F33F; يوم عرفة — يوم المغفرة العظمى</h2>
+  <p class="sec-sub">الثلاثاء ٢٦ مايو — التاسع من ذي الحجة ١٤٤٧هـ</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="arafa-banner">
+    <h2>يوم عرفة — حج القلوب</h2>
+    <p>من لم يستطع الوقوف بعرفة فليقف بين يدي الله بقلبه. الله يباهي ملائكته بعباده الصائمين الذاكرين القادمين إليه من كل مكان. هذا يومك للعتق من النار — فيه يُغفر لما لا يُحصى من العباد. لا تضيّع لحظة منه.</p>
+  </div>
+  <div class="grid2">
+    <div class="card"><span class="card-icon">&#x1F305;</span><div class="card-title">من الفجر حتى الشروق</div><div class="card-body">اجلس بعد الفجر تذكر الله وتقرأ حتى تشرق الشمس ثم صلّ ركعتين. <strong>يعدل حجة وعمرة كاملتين تامتين — لا تفوّته بأي ثمن.</strong></div></div>
+    <div class="card"><span class="card-icon">&#x2600;&#xFE0F;</span><div class="card-title">من الشروق حتى الزوال</div><div class="card-body">تلاوة القرآن + الصلاة على النبي ﷺ + ذكر متواصل. <strong>أكثر من: لا إله إلا الله وحده لا شريك له لا يفتأ لسانك منها.</strong></div></div>
+    <div class="card"><span class="card-icon">&#x1F31E;</span><div class="card-title">من الزوال حتى الغروب</div><div class="card-body"><strong>موسم الدعاء الأعظم.</strong> ارفع يديك وادعُ بكل ما في قلبك — للنفس والأهل والوالدين والمسلمين. اسأل الله مغفرة الذنوب كلها والعتق من النار ودخول الجنة. البكاء علامة القبول.</div></div>
+    <div class="card"><span class="card-icon">&#x1F932;</span><div class="card-title">ماذا تطلب في دعاء عرفة؟</div><div class="card-body"><strong>اسأل الله:</strong> المغفرة التامة لكل ذنب، العتق من النار، دخول الجنة، الثبات على الإيمان، حسن الخاتمة، العافية في الدين والدنيا والآخرة، الرزق الحلال، صلاح الذرية، توبة نصوحة، حج مبرور.</div></div>
+    <div class="card"><span class="card-icon">&#x1F4DD;</span><div class="card-title">اكتب دعاءك مسبقاً</div><div class="card-body">خصص الليلة لكتابة قائمة دعائك. اذكر كل أمنياتك دنيوية وأخروية وسمّ كل شخص تريد الدعاء له. الله كريم لا يُخيّب من أقبل إليه — والكثرة في الطلب تُرضيه سبحانه.</div></div>
+    <div class="card"><span class="card-icon">&#x1F319;</span><div class="card-title">بعد الغروب — ليلة العيد</div><div class="card-body">اشكر الله على توفيقه. أكثر من الاستغفار والتكبير. ليلة العيد من ليالي الإجابة. نم باكراً لصلاة العيد الساعة ٦:٠٠ ص — لا تسهر في اللهو.</div></div>
+  </div>
+</section>
+
+<!-- TAWBA -->
+<section class="sec rev" id="tawba">
+  <h2 class="sec-title">&#x1F49A; التوبة والمغفرة</h2>
+  <p class="sec-sub">باب الله مفتوح — والله يفرح بتوبة عبده أشد من فرح الضائع بما وجد</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="hl">قال الله تعالى: <strong style="color:var(--gold-light)">قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَى أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ</strong> <span style="color:var(--gold);font-size:.8rem"> — سورة الزمر: ٥٣</span></div>
+  <div class="steps">
+    <div class="step"><h4>الإقلاع الفوري عن الذنب</h4><p>لا توبة مع الإصرار على الذنب. كفّ عن المعصية الآن — في هذه اللحظة بالذات. لا تنتظر وقتاً آخر. كل تأخير خسارة، وكل لحظة تستغفر فيها هي بداية جديدة.</p></div>
+    <div class="step"><h4>الندم الصادق من القلب</h4><p>اعترف بين يدي الله بتقصيرك وخطئك بصدق تام. الندم هو جوهر التوبة وحقيقتها. لا تبرر ذنبك ولا تتهاون به — اعترف واندم وثق أن الله يقبل التائبين.</p></div>
+    <div class="step"><h4>العزم الصادق على عدم العودة</h4><p>اعقد مع الله عهداً صادقاً ألّا تعود لهذه المعصية. ضع خطة عملية تبعدك عن أسباب الوقوع فيها مستقبلاً — ابتعد عن أصحاب السوء، غيّر عاداتك، واملأ وقتك بالطاعة.</p></div>
+    <div class="step"><h4>ردّ المظالم للناس</h4><p>إن كان ذنبك تعلّق بحق إنسان — ردّ حقه واعتذر إليه وتحلّل منه. التوبة من حق العباد لا تتم إلا بردّه. لا تتكاسل — تواصل الآن قبل أن يفوت الوقت.</p></div>
+    <div class="step"><h4>الإكثار من الأعمال الصالحة</h4><p>«إن الحسنات يُذهبن السيئات» — سورة هود. اجعل هذه الأيام محطة تحوّل حقيقي: تبرّع، صلّ، اقرأ، ابتسم، ساعد. كل حسنة تمحو سيئة وترفع درجة.</p></div>
+    <div class="step"><h4>الدعاء بالقبول والثبات والمداومة</h4><p>«يا مقلّب القلوب ثبّت قلبي على دينك» — الترمذي. التوبة تحتاج مداومة ودعاءً مستمراً بالثبات. لا تظن التوبة مرة واحدة كافية — جدّدها كل يوم وكل صلاة.</p></div>
+  </div>
+  <div class="hl" style="margin-top:24px">💡 <strong style="color:var(--gold)">تذكّر دائماً:</strong> الله يباهي ملائكته بعباده في يوم عرفة ويقول: «انظروا إلى عبادي أتوني شعثاً غبراً من كل فجٍّ عميق». أنت حاضر في ذكر الله حتى وأنت في بيتك — ما دمت تقبل بصدق. لا يرجع أحد من يوم عرفة بذنوبه إن أقبل على الله بقلب صادق.</div>
+</section>
+
+
+<!-- BILLION HASANAT -->
+<section class="sec rev" id="billion">
+  <h2 class="sec-title">🌟 مليار حسنة في جلسة واحدة</h2>
+  <p class="sec-sub">صيغ التسبيح المضاعفة — عدد خلقه ورضا نفسه وزنة عرشه ومداد كلماته</p>
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="billion-section">
+    <div class="billion-intro">
+      قال النبي ﷺ لجويرية رضي الله عنها وقد وجدها تسبّح: «لقد قلت بعدكِ أربع كلمات ثلاث مرات لو وُزنت بما قلتِ منذ اليوم لوزنتهن: سبحان الله عدد خلقه، سبحان الله رضا نفسه، سبحان الله زنة عرشه، سبحان الله مداد كلماته» — رواه مسلم<br><br>
+      هذه الصيغة تُضاعف الحسنات إلى ما لا يُحصى — اختر الكلمة واقرأ الصيغ الموسّعة
+    </div>
+
+    <div class="billion-tabs">
+      <button class="btab on" onclick="showBillion('tasbeeh')">سبحان الله</button>
+      <button class="btab" onclick="showBillion('hamd')">الحمد لله</button>
+      <button class="btab" onclick="showBillion('tahleel')">لا إله إلا الله</button>
+      <button class="btab" onclick="showBillion('takbeer')">الله أكبر</button>
+      <button class="btab" onclick="showBillion('istighfar')">أستغفر الله</button>
+      <button class="btab" onclick="showBillion('salah')">الصلاة على النبي</button>
+      <button class="btab" onclick="showBillion('hawqala')">الحوقلة</button>
+      <button class="btab" onclick="showBillion('ikhlas')">سورة الإخلاص</button>
+    </div>
+
+    <div id="bp-tasbeeh" class="billion-panel show">
+      <div class="billion-formulas">
+        <div class="bformula">سُبحَانَ اللهِ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">سُبحَانَ اللهِ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">سُبحَانَ اللهِ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">سُبحَانَ اللهِ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">سُبحَانَ اللهِ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">سُبحَانَ اللهِ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">سُبحَانَ اللهِ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء في الوجود</span></div>
+        <div class="bformula">سُبحَانَ اللهِ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">سُبحَانَ اللهِ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة — رواها النبي ﷺ لجويرية — رواه مسلم</span></div>
+      </div>
+    </div>
+
+    <div id="bp-hamd" class="billion-panel">
+      <div class="billion-formulas">
+        <div class="bformula">الحَمدُ للهِ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">الحَمدُ للهِ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">الحَمدُ للهِ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">الحَمدُ للهِ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">الحَمدُ للهِ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">الحَمدُ للهِ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">الحَمدُ للهِ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء في الوجود</span></div>
+        <div class="bformula">الحَمدُ للهِ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">الحَمدُ للهِ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة — قياساً على حديث مسلم</span></div>
+      </div>
+    </div>
+
+    <div id="bp-tahleel" class="billion-panel">
+      <div class="billion-formulas">
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء</span></div>
+        <div class="bformula">لَا إلَهَ إلَّا اللهُ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">لَا إلَهَ إلَّا اللهُ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة</span></div>
+      </div>
+    </div>
+
+    <div id="bp-takbeer" class="billion-panel">
+      <div class="billion-formulas">
+        <div class="bformula">اللهُ أَكبَرُ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">اللهُ أَكبَرُ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">اللهُ أَكبَرُ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">اللهُ أَكبَرُ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">اللهُ أَكبَرُ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">اللهُ أَكبَرُ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">اللهُ أَكبَرُ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء</span></div>
+        <div class="bformula">اللهُ أَكبَرُ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">اللهُ أَكبَرُ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة</span></div>
+      </div>
+    </div>
+
+    <div id="bp-istighfar" class="billion-panel">
+      <div class="billion-formulas">
+        <div class="bformula">أَستَغفِرُ اللهَ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء</span></div>
+        <div class="bformula">أَستَغفِرُ اللهَ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">أَستَغفِرُ اللهَ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة</span></div>
+      </div>
+    </div>
+
+    <div id="bp-salah" class="billion-panel">
+      <div class="billion-formulas">
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء</span></div>
+        <div class="bformula">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">اللَّهُمَّ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة — رواه مسلم</span></div>
+      </div>
+    </div>
+
+    <div id="bp-hawqala" class="billion-panel">
+      <div class="billion-formulas">
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ عَدَدَ مَا خَلَقَ<span class="bformula-note">عدد خلقه كله</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ مِلءَ مَا خَلَقَ<span class="bformula-note">ملء خلقه كله</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ عَدَدَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">لا يُحصى عدده</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ مِلءَ مَا فِي السَّمَاوَاتِ وَالأَرضِ<span class="bformula-note">ملء السماوات والأرض</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ عَدَدَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ما أحصاه اللوح المحفوظ</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ مِلءَ مَا أَحصَى كِتَابُهُ<span class="bformula-note">ملء ما أحصى الكتاب</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ عَدَدَ كُلِّ شَيءٍ<span class="bformula-note">عدد كل شيء</span></div>
+        <div class="bformula">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ مِلءَ كُلِّ شَيءٍ<span class="bformula-note">ملء كل شيء</span></div>
+        <div class="bformula" style="grid-column:1/-1;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)">لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ<span class="bformula-note">✦ الجامعة</span></div>
+      </div>
+    </div>
+
+    <div id="bp-ikhlas" class="billion-panel">
+      <div class="billion-intro" style="margin-bottom:20px">
+        قال ﷺ: «قُلْ هُوَ اللهُ أَحَدٌ» تعدل ثلث القرآن — رواه مسلم. قراءتها عشر مرات تبني لك قصراً في الجنة.
+      </div>
+      <div class="billion-formulas">
+        <div class="bformula" style="grid-column:1/-1;font-size:clamp(1.1rem,3vw,1.6rem);padding:24px">بِسمِ اللهِ الرَّحمَنِ الرَّحيمِ<br>قُلْ هُوَ اللهُ أَحَدٌ ، اللهُ الصَّمَدُ ، لَم يَلِد ، وَلَم يُولَد ، وَلَم يَكُن لَهُ كُفُوًا أَحَدٌ<span class="bformula-note">✦ تعدل ثلث القرآن — قراءتها ١٠ مرات تبني قصراً في الجنة</span></div>
+      </div>
+      <div class="billion-hadith">قراءة «قل هو الله أحد» عشر مرات بنى الله له قصراً في الجنة — رواه أحمد وصححه الألباني<br>وتكفي بضع دقائق في اليوم لتحصيل هذا الأجر العظيم في هذه الأيام المباركة.</div>
+    </div>
+
+    <div class="billion-hadith">
+      ✦ هذه الصيغ لا تُقيَّد بعدد — قلها مرة واحدة بقلب حاضر وقد حصّلت من الأجر ما لا يُحصى بإذن الله.<br>
+      قال ﷺ: «من قال سبحان الله وبحمده عدد خلقه ورضا نفسه وزنة عرشه ومداد كلماته» — رواه مسلم
+    </div>
+  </div>
+</section>
+
+<!-- COUNTER -->
+<section class="sec rev" id="counter">
+  <h2 class="sec-title">&#x1F4FF; عداد الذكر</h2>
+  <p class="sec-sub">يُحفظ تلقائياً في جهازك — الحسنات تتراكم بالنية الصادقة لا بكبر العدد</p>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="ctr-box">
+    <div class="dhkr-sel" id="dhkrSel"></div>
+    <div class="ctr-lbl" id="ctrLbl">سُبحَانَ اللهِ</div>
+    <div class="ctr-num" id="ctrNum">&#x660;</div>
+    <div class="hasanat" id="hasanat">&#x2756; الحسنات: &#x660; (بإذن الله)</div>
+    <div class="pbar-wrap"><div class="pbar" id="pbar" style="width:0%"></div></div>
+    <div class="ctr-meta" id="ctrMeta">الهدف: &#x33;&#x30;&#x30; | تبقّى: &#x33;&#x30;&#x30;</div>
+    <div style="font-size:.74rem;color:var(--txt-dim);margin-bottom:4px">المجموع الكلي: <span id="totalSpan" style="color:var(--gold)">&#x660;</span></div>
+    <div class="ctr-btns">
+      <button class="btn-main" id="ctrBtn" onclick="doCount()">+ عدّ</button>
+      <button class="btn-sm" onclick="doReset()">إعادة هذا</button>
+      <button class="btn-sm" onclick="doResetAll()">إعادة الكل</button>
+    </div>
+    <div class="save-badge" id="saveBadge">&#x1F4BE; تم الحفظ تلقائياً</div>
+    <p style="font-size:.7rem;color:var(--txt-dim);margin-top:10px">اضغط <strong style="color:var(--gold)">المسافة</strong> كاختصار للعدّ</p>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section class="sec">
+  <h2 class="sec-title">&#x1F4A1; نصائح لاستثمار كل ثانية</h2>
+  <div class="divider">✦ ✦ ✦</div>
+  <div class="tips-grid">
+    <div class="tip"><div class="tip-i">&#x1F4F5;</div><div><h4>قلّل الشاشات</h4><p>كل دقيقة في التواصل الاجتماعي تسرق من رصيدك الأخروي. ثبّت الجوال أوقات العبادة.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x1F4A7;</div><div><h4>الطهارة الدائمة</h4><p>حافظ على وضوئك طوال اليوم. المتوضئ في حال عبادة حتى ولو لم يصلِّ.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x1F6CF;&#xFE0F;</div><div><h4>نم باكراً</h4><p>النوم بنية العبادة عبادة. الاستراحة لإعانتك على طاعة الله ليست ضياعاً.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x1F4DD;</div><div><h4>قائمة الدعاء</h4><p>اكتب كل ما تريد من ربك قبل يوم عرفة. لا تتكل على حضور الذهن في اللحظة.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x1F6B6;</div><div><h4>الذكر في كل تنقل</h4><p>في الطريق والسيارة والمشي — لا تُهدر هذه اللحظات. السبحة أو العداد معك دائماً.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467;</div><div><h4>أشرك الأهل</h4><p>اجمع عائلتك على ذكر جماعي ولو خمس دقائق. ذكّر أطفالك بفضل الأيام — أجرهم وأجرك.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x1F303;</div><div><h4>استثمر الليل</h4><p>الثلث الأخير من الليل أشرف الأوقات. ولو ركعتان وبكاء واستغفار — كافٍ لأن يغيّر الله حالك.</p></div></div>
+    <div class="tip"><div class="tip-i">&#x2764;&#xFE0F;</div><div><h4>أحسن الظن بالله</h4><p>لا تيأس من سعة رحمته مهما كانت ذنوبك. الله أكبر من كل ذنب. أقبل وسيقبل عليك.</p></div></div>
+  </div>
+</section>
+
+<div class="sep">&#x2756; &nbsp; &#x2756; &nbsp; &#x2756; &nbsp; &#x2756; &nbsp; &#x2756;</div>
+
+<footer class="footer">
+  <div class="footer-dua">اللهم تقبّل منا صيامنا وقيامنا وذكرنا ودعاءنا — وأعتق رقابنا من النار</div>
+  <p>جعل الله هذه الأيام مباركة عليك وعلى أهلك والمسلمين أجمعين</p>
+  <p style="margin-top:8px;opacity:.5">عشر ذي الحجة ١٤٤٧هـ — v2.5</p>
+  <div class="name-wrap">
+    <div class="name-orn">&#x2756; &#x2756; &#x2756;</div>
+    <div class="name-lbl">أُعِدَّ هذا الدليل لـ</div>
+    <div class="name-text">رَبْحي إبراهيم</div>
+    <div class="name-dua">اللهم اكتبه من المعتَقين من النار في هذه الأيام المباركة</div>
+    <div class="name-orn" style="margin-top:12px">&#x2756; &#x2756; &#x2756;</div>
+  </div>
+</footer>
+
+<script>
+// STARS
+const cv=document.getElementById('stars'),cx=cv.getContext('2d');
+function rsz(){cv.width=innerWidth;cv.height=innerHeight;}
+rsz();window.addEventListener('resize',rsz);
+const ST=Array.from({length:200},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.5+.3,t:Math.random()*Math.PI*2,sp:Math.random()*.015+.005}));
+function drawSt(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  const rh=document.body.classList.contains('ruhani');
+  ST.forEach(s=>{s.t+=s.sp;const a=(Math.sin(s.t)+1)/2*.8+.1;cx.beginPath();cx.arc(s.x*cv.width,s.y*cv.height,s.r,0,Math.PI*2);cx.fillStyle=rh?`rgba(200,180,255,${a})`:`rgba(245,237,216,${a})`;cx.fill();});
+  requestAnimationFrame(drawSt);
+}
+drawSt();
+
+// THEME
+function toggleTheme(){
+  const r=document.body.classList.toggle('ruhani');
+  document.getElementById('themeBtn').textContent=r?'🌑 ثيم زمردي':'🌙 ثيم روحاني';
+  localStorage.setItem('dh-theme',r?'r':'e');
+}
+if(localStorage.getItem('dh-theme')==='r'){
+  document.body.classList.add('ruhani');
+  document.getElementById('themeBtn').textContent='🌑 ثيم زمردي';
+}
+
+// NAV
+const SIDS=['days','prayer','ibadah','schedule','dhikr','hadith','dua','arafa','tawba','billion','counter'];
+function navTo(id){
+  const el=document.getElementById(id);if(!el)return;
+  const nh=document.getElementById('mainNav').offsetHeight;
+  window.scrollTo({top:el.getBoundingClientRect().top+pageYOffset-nh-10,behavior:'smooth'});
+  setAct(id);
+}
+function setAct(id){document.querySelectorAll('.nb').forEach((b,i)=>b.classList.toggle('on',SIDS[i]===id));}
+window.addEventListener('scroll',()=>{
+  const nh=document.getElementById('mainNav').offsetHeight;
+  let cur=SIDS[0];
+  SIDS.forEach(id=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=nh+80)cur=id;});
+  setAct(cur);
+},{passive:true});
+
+// DHIKR DATA
+const DHKR_DATA=[
+  {
+    name:'التهليل',
+    full:'لَا إلَهَ إلَّا اللهُ وَحدَهُ لَا شَريكَ لَهُ، لَهُ المُلكُ وَلَهُ الحَمدُ، وَهُوَ عَلَى كُلِّ شَيءٍ قَديرٌ',
+    info:'أفضل ما يقال يوم عرفة. قال ﷺ: «أفضل ما قلت أنا والنبيون من قبلي عشية عرفة: لا إله إلا الله وحده لا شريك له...» — رواه الترمذي. كرّره ١٠٠ مرة فأكثر من الزوال حتى الغروب.',
+    target:300,h:10
+  },
+  {
+    name:'التكبير',
+    full:'اللهُ أَكبَرُ، اللهُ أَكبَرُ، لَا إلَهَ إلَّا اللهُ، اللهُ أَكبَرُ، اللهُ أَكبَرُ وَلِلهِ الحَمدُ',
+    info:'التكبير المشروع في أيام العشر. كان ابن عمر وأبو هريرة يخرجان للسوق يكبّران ويكبّر الناس بتكبيرهما — البخاري. يُجهر به في البيت والطريق والمسجد.',
+    target:300,h:10
+  },
+  {
+    name:'الباقيات الصالحات',
+    full:'سُبحَانَ اللهِ، وَالحَمدُ للهِ، وَلَا إلَهَ إلَّا اللهُ، وَاللهُ أَكبَرُ',
+    info:'«الباقيات الصالحات أحبّ إلى الله من الدنيا وما فيها» — رواه مسلم. تملأ ما بين السماء والأرض. قلها ١٠٠ مرة صباحاً و١٠٠ مساءً.',
+    target:300,h:10
+  },
+  {
+    name:'تسبيح وتحميد',
+    full:'سُبحَانَ اللهِ وَبِحَمدِهِ، سُبحَانَ اللهِ العَظيمِ',
+    info:'«كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن: سبحان الله وبحمده، سبحان الله العظيم» — متفق عليه. تحطّ الخطايا كزبد البحر.',
+    target:300,h:10
+  },
+  {
+    name:'الاستغفار',
+    full:'أَستَغفِرُ اللهَ العَظيمَ الَّذي لَا إلَهَ إلَّا هُوَ الحَيُّ القَيُّومُ وَأَتوبُ إلَيهِ',
+    info:'من قالها غُفر له ذنبه ولو كان مثل زبد البحر. كل استغفارة تمحو سيئة وتُنبت حسنة. أكثر منها في هذه الأيام لا سيما في يوم عرفة.',
+    target:100,h:10
+  },
+  {
+    name:'تسبيح الخلق والعرش',
+    full:'سُبحَانَ اللهِ وَبِحَمدِهِ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ',
+    info:'«من قال هذا ثلاث مرات حين يصبح كنّ له عِدل ما يُسبَّح النهار كله» — رواه مسلم. ثلاث مرات فقط تعدل تسبيح يوم كامل!',
+    target:100,h:10
+  },
+  {
+    name:'ربنا آتنا',
+    full:'رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ',
+    info:'كان النبي ﷺ يكثر من هذا الدعاء لأنه جمع خيري الدنيا والآخرة — البقرة ٢٠١. قله دبر كل صلاة وفي يوم عرفة مراراً كثيرة.',
+    target:100,h:10
+  },
+  {
+    name:'سيد الاستغفار',
+    full:'اللَّهُمَّ أَنتَ رَبِّي لَا إلَهَ إلَّا أَنتَ، خَلَقتَنِي وَأَنَا عَبدُكَ، وَأَنَا عَلَى عَهدِكَ وَوَعدِكَ مَا استَطَعتُ، أَعوذُ بِكَ مِن شَرِّ مَا صَنَعتُ، أَبوءُ لَكَ بِنِعمَتِكَ عَلَيَّ، وَأَبوءُ بِذَنبِي فَاغفِر لِي فَإنَّهُ لَا يَغفِرُ الذُّنوبَ إلَّا أَنتَ',
+    info:'«من قالها في النهار موقناً بها فمات من يومه فهو من أهل الجنة» — البخاري. قلها كل صباح وكل مساء.',
+    target:100,h:10
+  },
+  {
+    name:'الحوقلة',
+    full:'لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ العَلِيِّ العَظيمِ',
+    info:'«كنز من كنوز الجنة» — رواه البخاري ومسلم. قال ﷺ: «من قالها دواء من تسعة وتسعين داءً أهونها الهم». قلها في كل وقت لا سيما عند المشقة والتعب.',
+    target:100,h:10
+  },
+  {
+    name:'الصلاة على النبي',
+    full:'اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ',
+    info:'قال ﷺ: «من صلى عليّ صلاة واحدة صلى الله عليه بها عشراً، وحُطَّت عنه عشر سيئات، ورُفعت له عشر درجات» — رواه مسلم. أكثر منها في العشر وفي يوم الجمعة.',
+    target:200,h:10
+  },
+];
+
+function showDhikrDetail(i){
+  const d=DHKR_DATA[i];
+  document.getElementById('dhkrDetailTitle').textContent=d.name;
+  document.getElementById('dhkrDetailText').textContent=d.full;
+  document.getElementById('dhkrDetailInfo').textContent=d.info;
+  const box=document.getElementById('dhkrDetail');
+  box.classList.add('show');
+  box.scrollIntoView({behavior:'smooth',block:'nearest'});
+  document.querySelectorAll('.dhkr-card').forEach((c,j)=>c.classList.toggle('selected',j===i));
+}
+function closeDhikrDetail(){
+  document.getElementById('dhkrDetail').classList.remove('show');
+  document.querySelectorAll('.dhkr-card').forEach(c=>c.classList.remove('selected'));
+}
+
+// COUNTER
+const DL=[
+  {l:'التهليل',       full:'لَا إلَهَ إلَّا اللهُ وَحدَهُ لَا شَريكَ لَهُ، لَهُ المُلكُ وَلَهُ الحَمدُ وَهُوَ عَلَى كُلِّ شَيءٍ قَديرٌ', t:300,h:10,k:'th'},
+  {l:'التكبير',       full:'اللهُ أَكبَرُ، اللهُ أَكبَرُ، لَا إلَهَ إلَّا اللهُ، اللهُ أَكبَرُ، اللهُ أَكبَرُ وَلِلهِ الحَمدُ', t:300,h:10,k:'tk'},
+  {l:'الباقيات',      full:'سُبحَانَ اللهِ، وَالحَمدُ للهِ، وَلَا إلَهَ إلَّا اللهُ، وَاللهُ أَكبَرُ', t:300,h:10,k:'bq'},
+  {l:'تسبيح وتحميد', full:'سُبحَانَ اللهِ وَبِحَمدِهِ، سُبحَانَ اللهِ العَظيمِ', t:300,h:10,k:'sb'},
+  {l:'الاستغفار',     full:'أَستَغفِرُ اللهَ العَظيمَ الَّذي لَا إلَهَ إلَّا هُوَ الحَيُّ القَيُّومُ وَأَتوبُ إلَيهِ', t:100,h:10,k:'is'},
+  {l:'تسبيح العرش',   full:'سُبحَانَ اللهِ وَبِحَمدِهِ عَدَدَ خَلقِهِ، وَرِضَا نَفسِهِ، وَزِنَةَ عَرشِهِ، وَمِدَادَ كَلِمَاتِهِ', t:100,h:10,k:'sk'},
+  {l:'ربنا آتنا',     full:'رَبَّنَا آتِنَا فِي الدُّنيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ', t:100,h:10,k:'rn'},
+  {l:'سيد الاستغفار', full:'اللَّهُمَّ أَنتَ رَبِّي لَا إلَهَ إلَّا أَنتَ، خَلَقتَنِي وَأَنَا عَبدُكَ، وَأَنَا عَلَى عَهدِكَ وَوَعدِكَ مَا استَطَعتُ، أَعوذُ بِكَ مِن شَرِّ مَا صَنَعتُ، أَبوءُ لَكَ بِنِعمَتِكَ عَلَيَّ، وَأَبوءُ بِذَنبِي فَاغفِر لِي فَإنَّهُ لَا يَغفِرُ الذُّنوبَ إلَّا أَنتَ', t:100,h:10,k:'sy'},
+  {l:'الحوقلة',       full:'لَا حَولَ وَلَا قُوَّةَ إلَّا بِاللهِ العَلِيِّ العَظيمِ', t:100,h:10,k:'hw'},
+  {l:'الصلاة على النبي', full:'اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ', t:200,h:10,k:'sl'},
+];
+const MS=[{at:33,m:'✨ ٣٣ — ثلث الهدف! واصل',c:'ms1'},{at:100,m:'🏅 ١٠٠ — مئة! بارك الله فيك',c:'ms2'},{at:200,m:'💚 ٢٠٠ — اللهم تقبّل منك',c:'ms3'},{at:300,m:'🎉 ٣٠٠ — اكتمل الهدف! تبارك الله',c:'ms2'}];
+const toAr=n=>n.toString().replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+
+let cur2=0,counts,tot;
+try{const s=JSON.parse(localStorage.getItem('dh-ctr-v3')||'{}');counts=s.c||new Array(DL.length).fill(0);tot=s.t||0;}
+catch(e){counts=new Array(DL.length).fill(0);tot=0;}
+if(counts.length<DL.length)counts=[...counts,...new Array(DL.length-counts.length).fill(0)];
+
+const sel2=document.getElementById('dhkrSel');
+DL.forEach((d,i)=>{const b=document.createElement('button');b.className='dsel'+(i===0?' on':'');b.textContent=d.l;b.onclick=()=>setCur2(i);sel2.appendChild(b);});
+
+function getCls(c){let r='';[...MS].reverse().forEach(m=>{if(c>=m.at&&!r)r=m.c;});return r;}
+function setCur2(i){cur2=i;document.querySelectorAll('.dsel').forEach((b,j)=>b.classList.toggle('on',j===i));upd2();}
+
+function upd2(){
+  const c=counts[cur2],d=DL[cur2],t=d.t;
+  document.getElementById('ctrLbl').textContent=d.full;
+  document.getElementById('ctrNum').textContent=toAr(c);
+  document.getElementById('ctrNum').className='ctr-num '+getCls(c);
+  document.getElementById('hasanat').textContent='❖ الحسنات: '+toAr(c*d.h)+' (بإذن الله)';
+  document.getElementById('pbar').style.width=Math.min(100,Math.round(c/t*100))+'%';
+  document.getElementById('totalSpan').textContent=toAr(tot);
+  const rem=Math.max(0,t-c);
+  document.getElementById('ctrMeta').textContent=rem>0?'الهدف: '+toAr(t)+' | تبقّى: '+toAr(rem):'✅ اكتمل! '+toAr(t)+' مرة';
+}
+
+function save2(){
+  try{
+    localStorage.setItem('dh-ctr-v3',JSON.stringify({c:counts,t:tot}));
+    const b=document.getElementById('saveBadge');b.classList.add('show');setTimeout(()=>b.classList.remove('show'),2000);
+  }catch(e){}
+}
+
+function showToast(msg){const old=document.querySelector('.toast');if(old)old.remove();const d=document.createElement('div');d.className='toast';d.textContent=msg;document.body.appendChild(d);setTimeout(()=>d.remove(),3000);}
+
+
+function showBillion(id){
+  document.querySelectorAll('.billion-panel').forEach(p=>p.classList.remove('show'));
+  document.querySelectorAll('.btab').forEach(b=>b.classList.remove('on'));
+  const panel=document.getElementById('bp-'+id);
+  if(panel) panel.classList.add('show');
+  event.target.classList.add('on');
+}
+function doCount(){
+  counts[cur2]++;tot++;
+  const c=counts[cur2];MS.forEach(m=>{if(c===m.at)showToast(m.m);});
+  const btn=document.getElementById('ctrBtn');
+  btn.style.transform='scale(.95)';setTimeout(()=>btn.style.transform='',100);
+  upd2();save2();
+}
+function doReset(){if(!confirm('إعادة هذا الذكر؟'))return;counts[cur2]=0;upd2();save2();}
+function doResetAll(){if(!confirm('إعادة جميع الأذكار؟'))return;counts=new Array(DL.length).fill(0);tot=0;upd2();save2();}
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target===document.body){e.preventDefault();doCount();}});
+upd2();
+
+// Scroll reveal
+const revObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:0.06});
+document.querySelectorAll('.rev').forEach(el=>revObs.observe(el));
+
+// Auto-hide hint after 8s if user scrolled (means it works fine)
+setTimeout(()=>{
+  const h=document.getElementById('browserHint');
+  if(h) h.style.display='none';
+},9000);
+</script>
+</body>
+</html>
